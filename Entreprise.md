@@ -176,7 +176,7 @@ La station est désormais remplie, rendez-vous à la suivante !
 
 ### Station Publique
 
-![Station Publique](https://i.imgur.com/LX9YvfU.jpeg) <br>
+![Station Publique](https://i.imgur.com/eG1flR2.jpeg) <br>
 
 - 3 Stations publiques Hélicoptère pour Kérosène. <br>
 
@@ -184,16 +184,14 @@ La station est désormais remplie, rendez-vous à la suivante !
 
 ### Station Privée
 
-![Station Privée](https://i.imgur.com/ySuavWn.png) <br>
+![Station Privée](https://i.imgur.com/KiwEb1b.png) <br>
 
 - Les FDO, LSMC, CarlJR, Twitch News et New Gahray possèdent deux station, carburant et Kérosène. <br>
 - L’entreprise BAUN possèdent deux stations de carburant. <br> <br>
 
 ## Véhicules
 
-![Véhicules](https://static.wikia.nocookie.net/soz/images/7/7c/V%C3%A9hicule_MTP.png/revision/latest?cb=20220723185659&path-prefix=fr) <br>
-
-![Tanker](https://i.imgur.com/4UH9Aqs.png) <br>
+![Tanker](https://i.imgur.com/s5jVhoh.png) <br>
 **Tanker ( Citerne )** <br>
 
 **Code du véhicule :** tanker <br>
