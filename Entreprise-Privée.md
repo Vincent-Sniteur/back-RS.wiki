@@ -58,7 +58,7 @@ _Une fois la citerne remplie, l’action se termine et direction la raffinerie._
 
 ### Raffinerie (Transformation)
 
-![Raffinerie Zone](https://i.imgur.com/7vqAIIn.jpeg)
+![Raffinerie Zone](https://i.imgur.com/cNJWa9o.png)
 
 - Le joueur fait comme au puits de récolte, il connecte le tanker à une des 3 Citernes permettant de faire le raffinage. <br>
 
