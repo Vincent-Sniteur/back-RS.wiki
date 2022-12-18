@@ -9,9 +9,9 @@
 
 <div dir="ltr" style="margin-left:0pt;" align="left">
 
-| Logo                                         | Local Entreprise | Localisation |
-| -------------------------------------------- | ---------------- | ---------------------- |
-| ![Logo MTP](https://i.imgur.com/BMSaiNE.png) |                  |                        |
+| Logo                                         | Bâtiment | Localisation |
+| -------------------------------------------- | ---------------- | ------------ |
+| ![Logo MTP](https://i.imgur.com/BMSaiNE.png) |                  |              |
 
 </div>
 
