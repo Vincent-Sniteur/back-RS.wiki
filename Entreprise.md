@@ -19,6 +19,7 @@
 
 - La MTP est le service pétrolier de Los Santos.<br>
 - Leur principale activité est le raffinage de pétrole pour la création d’essence et le ravitaillement des stations public et privé de chaque entreprise. <br>
+- La MTP est une entreprise privée et génère des revenus grâce au remplissage des stations de l'île ainsi que l'exportation. <br>
 
 ## Le Travail
 
@@ -67,13 +68,13 @@ _Une fois la citerne remplie, l’action se termine et direction la raffinerie._
 
 ![Raffinerie](https://i.imgur.com/kunXViI.png)
 
-- Une fois connecté, le joueur doit attendre 4 minutes pour que la citerne se remplisse de **Pétrole conditionné** et de **Résidus de pétrole conditionnés** à la place du **Pétrole Brut**.<br>
+- Une fois connecté, le joueur doit attendre 4 minutes pour que la citerne se remplisse de **Pétrole conditionné** et de **Résidus de pétrole lourd conditionnés** à la place du **Pétrole Brut**.<br>
 
 _Une fois la citerne remplie, l’action se termine et direction les bureaux de l'entreprise._ <br>
 
 ### Transformation (Distribution)
 
-- Les joueurs doivent à la main sortir le **Pétrole conditionné** et le **Résidu de pétrole conditionnés** du camion pour les stocké ou transformer.
+- Les joueurs doivent à la main sortir le **Pétrole conditionné** et le **Résidus de pétrole lourd conditionnés** du camion pour les stocké ou transformer.
 - La transformation s'effectu auprès d'une machine et lance une animation de 1 à 2 minutes. <br><br>
 
 **Pétrole conditionné** est transformé en : **Carburant conditionné**. <br>
@@ -96,7 +97,7 @@ _Une fois la citerne remplie, l’action se termine et direction les bureaux de 
 - Cet objet permet de remplir les hélicoptères à la main, mais ne permet pas de remplir les stations. <br>
 - Échange _3x Kérozène conditionné_ pour _1x Bidon de Kérosène_ lors de la confection. <br><br>
 
-**Résidus de pétrole conditionnés** <br>
+**Résidus de pétrole lourd conditionnés** <br>
 
 - Peut-être stocker dans le coffre d’entreprise, mais doit être amené à l’entreprise BlueBird afin de s’en débarrasser. <br>
 - L’objet ne sert à rien d’autre hormis créer un circuit ouvert avec une autre entreprise. <br><br>
@@ -118,61 +119,76 @@ La station est désormais remplie, rendez-vous à la suivante !
 - L’entreprise a la possibilité de revendre son surplus de Carburant conditionné et de Kérosène conditionné dans une citerne du Port de Los Santos.
 - Ils doivent connecter le tanker à une Citerne permettant la revente.
 
-## LES OBJETS
+## Les Objets
 
-Nom : Pétrole brut
-Description : Le pétrole brut est raffiné en toutes sortes de ressources à base de pétrole, telles que le carburant.
-Poids : 5 kg par Unité
+![Pétrole brut](https://i.imgur.com/Hqc9oHt.png) <br>
+**Nom :** Pétrole brut <br>
+**Description :** Le pétrole brut est raffiné en toutes sortes de ressources à base de pétrole, telles que le carburant. <br>
+**Poids :** 5 kg par Unité <br> <br>
 
-Nom : Pétrole conditionné
-Description : Pétrole brut, conditionné pour le transport ou pour être utilisé comme carburant.
-Poids : 1.6 kg par Unité
+![Pétrole conditionné](https://i.imgur.com/JNdnOhL.png) <br>
+**Nom :** Pétrole conditionné <br>
+**Description :** Pétrole brut, conditionné pour le transport ou pour être utilisé comme carburant. <br>
+**Poids :** 1.6 kg par Unité <br> <br>
 
-Nom : Résidus de pétrole lourd conditionnés
-Description : Du résidu polluants prêt à être livré à BlueBird.
-Poids : 0.3 kg par Unité
+![Résidus de pétrole lourd conditionnés](https://i.imgur.com/lB1TqW4.png) <br>
+**Nom :** Résidus de pétrole lourd conditionnés <br>
+**Description :** Du résidu polluants prêt à être livré à BlueBird. <br>
+**Poids :** 0.3 kg par Unité <br> <br>
 
-Nom : Carburant conditionné
-Description : Du carburant conditionné servant à remplir les différentes stations services.
-Poids : 1 kg par Unité
-Litres : 10L par Unité
+![Carburant conditionné](https://i.imgur.com/71fVwPe.png) <br>
+**Nom :** Carburant conditionné <br>
+**Description :** Du carburant conditionné servant à remplir les différentes stations services. <br>
+**Poids :** 1 kg par Unité <br>
+**Litres :** 10L par Unité <br> <br>
 
-Nom : Bidon de carburant conditionné
-Description : Du carburant conditionné servant à remplir les différents véhicules à la main.
-Poids : 1 kg par Unité
-Litres : 30L par Unité
+![Bidon de Carburant](https://i.imgur.com/yvV3aW7.png) <br>
+**Nom :** Bidon de carburant <br>
+**Description :** Du carburant conditionné servant à remplir les différents véhicules à la main. <br>
+**Poids :** 1 kg par Unité <br>
+**Litres :** 30L par Unité <br> <br>
 
-Nom : Kérosène conditionné
-Description : Du Kérosène conditionné servant à remplir les différentes stations services pour hélicoptère.
-Poids : 1 kg par Unité
-Litres : 10L par Unité
+![Kérosène conditionné](https://i.imgur.com/qln6oQc.png) <br>
+**Nom :** Kérosène conditionné <br>
+**Description :** Du Kérosène conditionné servant à remplir les différentes stations services pour hélicoptère. <br>
+**Poids :** 1 kg par Unité <br>
+**Litres :** 10L par Unité <br> <br>
 
-Nom : Bidon de Kérosène conditionné
-Description : Du carburant conditionné servant à remplir les différents Hélicoptère à la main.
-Poids : 1 kg par Unité
-Litres : 30L par Unité
+![Bidon de kérosène](https://i.imgur.com/nod2bfc.png) <br>
+**Nom :** Bidon de Kérosène <br>
+**Description :** Du carburant conditionné servant à remplir les différents Hélicoptère à la main. <br>
+**Poids :** 1 kg par Unité <br>
+**Litres :** 30L par Unité <br> <br>
 
-Les Stations
-L’entreprise possède une carte sur le panel permettant de suivre la consommation des stations publique et privée et de savoir quand ils ont besoin d’être ravitaillé.
+## Les Stations
 
-Chaque station y est numérotée
-Stations du Nord : de 1 à 12 & la 28.
-Stations du Sud : de 13 à 27.
-Stations de kérosène : de 29 à 31.
+![Carte Stations](https://i.imgur.com/ukJiVXr.png) <br>
 
-Chaque Station possède une capacité de 2000 Litres de Carburant ou Kérosène.
-Chaque entreprise possède une à deux stations.
+- L’entreprise possède une carte sur le panel permettant de suivre la consommation des stations publique et privée et de savoir quand ils ont besoin d’être ravitaillé. <br> <br>
 
-Publique
+**Chaque station y est numérotée** <br>
 
-- 3 Stations publiques Hélicoptère pour Kérosène.
+- Stations du Nord : de 1 à 12 & la 28.
+- Stations du Sud : de 13 à 27.
+- Stations de kérosène : de 29 à 31. <br> <br>
 
-- 27 Stations publiques pour Carburant.
+- Chaque Station possède une capacité de 2000 Litres de Carburant ou Kérosène. <br>
+- Chaque entreprise possède une à deux stations. <br>
 
-Privé
+### Station Publique
 
-Les FDO, LSMC, CarlJR, Twitch News et New Gahray possèdent deux station, carburant et Kérosène.
-L’entreprise BAUN possèdent deux stations de carburant.
+![Station Publique](https://i.imgur.com/T0eqhuy.jpeg) <br>
+
+- 3 Stations publiques Hélicoptère pour Kérosène. <br>
+
+- 27 Stations publiques pour Carburant. <br> <br>
+
+### Station Privée
+
+![Station Privée](https://i.imgur.com/71e80xf.png) <br>
+
+- Les FDO, LSMC, CarlJR, Twitch News et New Gahray possèdent deux station, carburant et Kérosène. <br>
+- L’entreprise BAUN possèdent deux stations de carburant. <br> <br>
 
 Véhicules
 
