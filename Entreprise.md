@@ -9,9 +9,9 @@
 
 <div dir="ltr" style="margin-left:0pt;" align="left">
 
-| Logo                                         | Local Entreprise |
-| -------------------------------------------- | ---------------- |
-| ![Logo MTP](https://i.imgur.com/BMSaiNE.png) |                  |
+| Logo                                         | Local Entreprise | Localisation |
+| -------------------------------------------- | ---------------- | ---------------------- |
+| ![Logo MTP](https://i.imgur.com/BMSaiNE.png) |                  |                        |
 
 </div>
 
@@ -104,7 +104,7 @@ _Une fois la citerne remplie, l’action se termine et direction les bureaux de 
 
 ## Distribution
 
-Le Carburant conditionné doit être placé dans notre Phantom Tanker, direction les stations essences !
+- Le Carburant conditionné doit être placé dans notre Phantom Tanker, direction les stations essences !
 
 Une fois arrivé à une station service, le joueur fait l’action avec le 3ème oeil pour “Connecter le Tanker” sur une station service et “Remplir la station” [Cela ouvre une fenêtre où on choisit la quantité à mettre]
 
@@ -202,7 +202,7 @@ La station est désormais remplie, rendez-vous à la suivante !
 - Utilisé exclusivement pour des objets liés a l’entreprise MTP. <br> <br>
 
 ![Camion](https://i.imgur.com/9Z7Z2Zg.png) <br>
-**Tanker ( Citerne )** <br>
+**Phantom ( Citerne )** <br>
 
 **Code du véhicule :** phantom <br>
 
