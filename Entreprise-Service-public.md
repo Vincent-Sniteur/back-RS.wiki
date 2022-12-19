@@ -247,6 +247,13 @@
 | Poumon | Permet de rendre un Poumon au joueur, une ablation de l'organe doit être faite avant.    |poumon|
 | Rein | Permet de rendre un Rein au joueur, une ablation de l'organe doit être faite avant.          |rein|
 | Foie | Permet de rendre un Foie au joueur, une ablation de l'organe doit être faite avant.           |foie|
+| Fiole urinaire vide | Permet de collecter l'urine d’un joueur dans le but de le tester pour connaitre les statistiques d’un joueur           ||
+| Fiole urinaire pleine | Consommable a utiliser dans la centrifugeuse de l'hopital pour connaitre les statistiques d’un joueur    ||
+| Fiole de sang vide | Permet de collecter le sang d’un joueur dans le but de le tester pour connaitre les statistiques d’un joueur           ||
+| Fiole de sang pleine | Consommable a utiliser dans la centrifugeuse de l'hopital pour connaitre les statistiques d’un joueur           ||
+| Antidépresseur | Consommable qui permet de faire baisser le stress d’un joueur ||
+| Guide de santé | Livre d'explication de la feature My Summer Body (Stress & Sport)           | |
+| Antiacide | Consommable qui permet de soigner les brulures d’estomac           |antiacide|
 
 </div>
 </b>
