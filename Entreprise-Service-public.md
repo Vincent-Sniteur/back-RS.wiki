@@ -120,6 +120,16 @@
 | Tazer               |                                                                                           |                |
 | Tenue               | Permet au joueur de se changer n'importe ou pour remettre l'uniforme de police            |                |
 
+| BCSO                 | Description             | Code admin          | Icone                                                     |
+| -------------------- | ----------------------- | ------------------- | --------------------------------------------------------- |
+| Revolver lourd MK II | Arme de service du BCSO | weapon_revolver_mk2 | ![Revolver lourd MK II](https://i.imgur.com/2G5FJJu.jpeg) |
+| .357 Magnum          | Munition pour Revolver  | ammo_02             | ![.357 Magnum](https://i.imgur.com/2G5FJJu.jpeg)          |
+
+| LSPD           | Description             | Code admin        | Icone                                               |
+| -------------- | ----------------------- | ----------------- | --------------------------------------------------- |
+| Pistolet MK II | Arme de service du LSPD | weapon_pistol_mk2 | ![Pistolet MK II](https://i.imgur.com/2G5FJJu.jpeg) |
+| 9x19 AP        | Munition pour Pistolet  | ammo_01           | ![9x19 AP](https://i.imgur.com/2G5FJJu.jpeg)        |
+
 </div>
 </b>
 
@@ -134,8 +144,8 @@
 
 <div dir="ltr" style="margin-left:0pt;" align="center">
 
-| Logo                                          | Bâtiment     | Localisation                                   |
-| --------------------------------------------- | ------------ | ---------------------------------------------- |
+| Logo                                          | Bâtiment                                          | Localisation                                   |
+| --------------------------------------------- | ------------------------------------------------- | ---------------------------------------------- |
 | ![Logo LSMC](https://i.imgur.com/4oTkQwG.png) | ![batiment-lsmc](https://i.imgur.com/goXe8Ba.png) | ![local-lsmc](https://i.imgur.com/mojHYOt.png) |
 
 </div>
@@ -153,15 +163,15 @@
 
 **Liste des grades, du plus gradé au moins gradé :** <br>
 
-| Grades |
-| ------ |
-| Directeur |
-| Adjoint      |
-| Responsable      |
-| Spécialiste|
-| Titulaire      |
-| Résident      |
-| Interne      |
+| Grades      |
+| ----------- |
+| Directeur   |
+| Adjoint     |
+| Responsable |
+| Spécialiste |
+| Titulaire   |
+| Résident    |
+| Interne     |
 
 <br> <br>
 
@@ -182,13 +192,13 @@
 </div>
 <div dir="ltr" style="margin-left:0pt;" align="center">
 
-| Intéraction             | Actions                                                                                         | Icone |
-| ----------------------- | ----------------------------------------------------------------------------------------------- | ----- |
-| Acheter un antidouleur  | Donne un antidouleur au joueur, celui-ci peut le consommer comme un antidouleur normal.         |![antidouleur](https://i.imgur.com/Pos2TDQ.png)|
-| Acheter une pommade     | Donne une pommade au joueur, celui-ci peut le consommer comme un antidouleur normal.            |![pommade](https://i.imgur.com/EwHv8IB.png)|
-| Acheter un antibiotique | Donne un antibiotique au joueur, celui-ci peut le consommer comme un antidouleur normal.        |![antibiotique](https://i.imgur.com/dxb4lrZ.png)|
-| Acheter un mouchoir     | Donne un mouchoir au joueur, celui-ci peut le consommer comme un antidouleur normal.            |![mouchoir](https://i.imgur.com/t3eSWAq.png)|
-| Soins médicaux          | Soigne Totalement le joueur, permet de soigner la grippe et rempalce l'utilisation d'antiacide. |![soin](https://i.imgur.com/FZSQWqc.png)|
+| Intéraction             | Actions                                                                                         | Icone                                            |
+| ----------------------- | ----------------------------------------------------------------------------------------------- | ------------------------------------------------ |
+| Acheter un antidouleur  | Donne un antidouleur au joueur, celui-ci peut le consommer comme un antidouleur normal.         | ![antidouleur](https://i.imgur.com/Pos2TDQ.png)  |
+| Acheter une pommade     | Donne une pommade au joueur, celui-ci peut le consommer comme un antidouleur normal.            | ![pommade](https://i.imgur.com/EwHv8IB.png)      |
+| Acheter un antibiotique | Donne un antibiotique au joueur, celui-ci peut le consommer comme un antidouleur normal.        | ![antibiotique](https://i.imgur.com/dxb4lrZ.png) |
+| Acheter un mouchoir     | Donne un mouchoir au joueur, celui-ci peut le consommer comme un antidouleur normal.            | ![mouchoir](https://i.imgur.com/t3eSWAq.png)     |
+| Soins médicaux          | Soigne Totalement le joueur, permet de soigner la grippe et rempalce l'utilisation d'antiacide. | ![soin](https://i.imgur.com/FZSQWqc.png)         |
 
 </div>
 
@@ -200,16 +210,16 @@
 
 <div dir="ltr" style="margin-left:0pt;" align="center">
 
-| Liste des véhicules                                               |
-| -------------------------------------------------- |
+| Liste des véhicules                               |
+| ------------------------------------------------- |
 | ![Vehicule LSMC](https://i.imgur.com/itQx2g4.png) |
-| Granger, Spawncode : _ambcar_                      |
+| Granger, Spawncode : _ambcar_                     |
 | ![Vehicule LSMC](https://i.imgur.com/KG0mR8V.png) |
-| Ambulance, Spawncode : _ambulance_                 |
+| Ambulance, Spawncode : _ambulance_                |
 | ![Vehicule LSMC](https://i.imgur.com/trZNjws.png) |
-| Camion de Pompier, Spawncode : _firetruk_          |
+| Camion de Pompier, Spawncode : _firetruk_         |
 | ![Vehicule LSMC](https://i.imgur.com/vvR8Ig4.png) |
-| Hélicoptère, Spawncode : _polmav_                  |
+| Hélicoptère, Spawncode : _polmav_                 |
 
 </div>
 <br> <br>
@@ -219,41 +229,41 @@
 - Un magasin entreprise est disponible pour le service, accessible avec le 3èmes oeil (touche “alt” par défaut) : <br>
 <div dir="ltr" style="margin-left:0pt;" align="center">
 
-| LSMC                                                                |
-| ------------------------------------------------------------------- |
-| ![Shop Patron LSMC](https://i.imgur.com/JCN5txS.png)               |
-| Commode noir dans le bureau de la direction |
+| LSMC                                                 |
+| ---------------------------------------------------- |
+| ![Shop Patron LSMC](https://i.imgur.com/JCN5txS.png) |
+| Commode noir dans le bureau de la direction          |
 
 </div> <br> <br>
 
 - Liste des équipements achetables via le magasin entreprise :
 <div dir="ltr" style="margin-left:0pt;" align="center">
 
-| LSPD & BCSO         | Description                                                                               | Code admin     |
-| ------------------- | ----------------------------------------------------------------------------------------- | -------------- |
-| Gilet pare-balles   | Gilet pare-balle utilisable pour se protéger des balles, ajoute une armure au joueur.     | armor          |
-| Radio               | Radio courte porter.                                                                      | radio          |
-| Antibiotique  | Objet consommable qui permet de soigner une intoxication alimentaire. | antibiotic|
-| Antidouleur      | Objet consommable qui permet de soigner un mal de dos| painkiller  |
-| Tenue               | Permet au joueur de se changer n'importe où pour remettre l'uniforme du LSMC.            |                |
-| Défibrillateur | Objet consommable qui permet de réanimer un joueur, objet utilisable par n’importe quel joueur. |defibrillator|
-| Poche vide| Objet consommable qui permet de collecter du sang sur un joueur, se transforme en poche de sang une fois remplie.|empty_bloodbag|
-| Poche de sang               | Objet consommable qui permet de réanimer un joueur            |bloodbag|
-| Trousse de secours               | Consommable utilisable avec un Btarget pour soigner un joueur, Soigne aussi la grippe.            |firstaid|
-| Pommade               | Objet consommable qui permet de soigner les rougeurs           |pommade|
-| Mouchoir               | Objet consommable qui permet de soigner un rhume            |tissue|
-| Extincteur               | Permet d’éteindre les feux, possède 20 charges, disparaît une fois toutes les charges utilisées            |weapon_fireextinguisher|
-| Bâton de marche | Canne, l’utilisation donne automatiquement la démarche “boiteux” au joueur            |walkstick|
-| Poumon | Permet de rendre un Poumon au joueur, une ablation de l'organe doit être faite avant.    |poumon|
-| Rein | Permet de rendre un Rein au joueur, une ablation de l'organe doit être faite avant.          |rein|
-| Foie | Permet de rendre un Foie au joueur, une ablation de l'organe doit être faite avant.           |foie|
-| Fiole urinaire vide | Permet de collecter l'urine d’un joueur dans le but de le tester pour connaitre les statistiques d’un joueur           ||
-| Fiole urinaire pleine | Consommable a utiliser dans la centrifugeuse de l'hopital pour connaitre les statistiques d’un joueur    ||
-| Fiole de sang vide | Permet de collecter le sang d’un joueur dans le but de le tester pour connaitre les statistiques d’un joueur           ||
-| Fiole de sang pleine | Consommable a utiliser dans la centrifugeuse de l'hopital pour connaitre les statistiques d’un joueur           ||
-| Antidépresseur | Consommable qui permet de faire baisser le stress d’un joueur ||
-| Guide de santé | Livre d'explication de la feature My Summer Body (Stress & Sport)           | |
-| Antiacide | Consommable qui permet de soigner les brulures d’estomac           |antiacide|
+| Objets du LSMC        | Description                                                                                                       | Code admin              |
+| --------------------- | ----------------------------------------------------------------------------------------------------------------- | ----------------------- |
+| Gilet pare-balles     | Gilet pare-balle utilisable pour se protéger des balles, ajoute une armure au joueur.                             | armor                   |
+| Radio                 | Radio courte porter.                                                                                              | radio                   |
+| Antibiotique          | Objet consommable qui permet de soigner une intoxication alimentaire.                                             | antibiotic              |
+| Antidouleur           | Objet consommable qui permet de soigner un mal de dos                                                             | painkiller              |
+| Tenue                 | Permet au joueur de se changer n'importe où pour remettre l'uniforme du LSMC.                                     |                         |
+| Défibrillateur        | Objet consommable qui permet de réanimer un joueur, objet utilisable par n’importe quel joueur.                   | defibrillator           |
+| Poche vide            | Objet consommable qui permet de collecter du sang sur un joueur, se transforme en poche de sang une fois remplie. | empty_bloodbag          |
+| Poche de sang         | Objet consommable qui permet de réanimer un joueur                                                                | bloodbag                |
+| Trousse de secours    | Consommable utilisable avec un Btarget pour soigner un joueur, Soigne aussi la grippe.                            | firstaid                |
+| Pommade               | Objet consommable qui permet de soigner les rougeurs                                                              | pommade                 |
+| Mouchoir              | Objet consommable qui permet de soigner un rhume                                                                  | tissue                  |
+| Extincteur            | Permet d’éteindre les feux, possède 20 charges, disparaît une fois toutes les charges utilisées                   | weapon_fireextinguisher |
+| Bâton de marche       | Canne, l’utilisation donne automatiquement la démarche “boiteux” au joueur                                        | walkstick               |
+| Poumon                | Permet de rendre un Poumon au joueur, une ablation de l'organe doit être faite avant.                             | poumon                  |
+| Rein                  | Permet de rendre un Rein au joueur, une ablation de l'organe doit être faite avant.                               | rein                    |
+| Foie                  | Permet de rendre un Foie au joueur, une ablation de l'organe doit être faite avant.                               | foie                    |
+| Fiole urinaire vide   | Permet de collecter l'urine d’un joueur dans le but de le tester pour connaitre les statistiques d’un joueur      |                         |
+| Fiole urinaire pleine | Consommable a utiliser dans la centrifugeuse de l'hopital pour connaitre les statistiques d’un joueur             |                         |
+| Fiole de sang vide    | Permet de collecter le sang d’un joueur dans le but de le tester pour connaitre les statistiques d’un joueur      |                         |
+| Fiole de sang pleine  | Consommable a utiliser dans la centrifugeuse de l'hopital pour connaitre les statistiques d’un joueur             |                         |
+| Antidépresseur        | Consommable qui permet de faire baisser le stress d’un joueur                                                     |                         |
+| Guide de santé        | Livre d'explication de la feature My Summer Body (Stress & Sport)                                                 |                         |
+| Antiacide             | Consommable qui permet de soigner les brulures d’estomac                                                          | antiacide               |
 
 </div>
 </b>
