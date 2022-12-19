@@ -27,14 +27,14 @@
 
 <div dir="ltr" style="margin-left:0pt;" align="center">
 
-| LSPD                                                   | BCSO                                                   |
-| ------------------------------------------------------ | ------------------------------------------------------ |
-| ![Batiment LSPD](https://i.imgur.com/Sy1lh1B.jpeg)     | ![Batiment BCSO](https://i.imgur.com/Tfcsbid.jpeg)     |
-| Insigne LSPD                                           | Insigne BCSO                                           |
-| ![Insigne LSPD](https://i.imgur.com/Do5DzJe.png)       | ![Insigne BCSO](https://i.imgur.com/rLt6eVM.png)       |
-| Localisation LSPD                                      | Localisation BCSO                                      |
-| ![Localisation LSPD](https://i.imgur.com/Sy1lh1B.jpeg) | ![Localisation BCSO](https://i.imgur.com/Tfcsbid.jpeg) |
-| Vinewood Boulevard, Los santos                         | Alhambra Drive, Sandy Shores                           |
+| LSPD                                                  | BCSO                                                  |
+| ----------------------------------------------------- | ----------------------------------------------------- |
+| ![Batiment LSPD](https://i.imgur.com/Sy1lh1B.jpeg)    | ![Batiment BCSO](https://i.imgur.com/Tfcsbid.jpeg)    |
+| Insigne LSPD                                          | Insigne BCSO                                          |
+| ![Insigne LSPD](https://i.imgur.com/Do5DzJe.png)      | ![Insigne BCSO](https://i.imgur.com/rLt6eVM.png)      |
+| Localisation LSPD                                     | Localisation BCSO                                     |
+| ![Localisation LSPD](https://i.imgur.com/T9k3vAh.png) | ![Localisation BCSO](https://i.imgur.com/PJ5UmuE.png) |
+| Vinewood Boulevard, Los santos                        | Alhambra Drive, Sandy Shores                          |
 
 </div>
 
@@ -134,9 +134,9 @@
 
 <div dir="ltr" style="margin-left:0pt;" align="center">
 
-| Logo                                          | Bâtiment     | Localisation |
-| --------------------------------------------- | ------------ | ------------ |
-| ![Logo LSMC](https://i.imgur.com/4oTkQwG.png) | construction |              |
+| Logo                                          | Bâtiment     | Localisation                                   |
+| --------------------------------------------- | ------------ | ---------------------------------------------- |
+| ![Logo LSMC](https://i.imgur.com/4oTkQwG.png) | construction | ![local-lsmc](https://i.imgur.com/mojHYOt.png) |
 
 </div>
 
@@ -258,9 +258,9 @@
 
 <div dir="ltr" style="margin-left:0pt;" align="center">
 
-| Logo                                           | Bâtiment     | Localisation |
-| ---------------------------------------------- | ------------ | ------------ |
-| ![Logo Stonk](https://i.imgur.com/Y8IY4QP.png) | construction |              |
+| Logo                                           | Bâtiment     | Localisation                                    |
+| ---------------------------------------------- | ------------ | ----------------------------------------------- |
+| ![Logo Stonk](https://i.imgur.com/Y8IY4QP.png) | construction | ![Local Stonk](https://i.imgur.com/e8oiDF5.png) |
 
 </div>
 
