@@ -31,7 +31,7 @@
 | ------------------------------------------------------ | ------------------------------------------------------ |
 | ![Batiment LSPD](https://i.imgur.com/Sy1lh1B.jpeg)     | ![Batiment BCSO](https://i.imgur.com/Tfcsbid.jpeg)     |
 | Insigne LSPD                                           | Insigne BCSO                                           |
-| ![Insigne LSPD](https://i.imgur.com/Do5DzJe.png)       | ![Insigne BCSO](https://i.imgur.com/Tfcsbid.jpeg)      |
+| ![Insigne LSPD](https://i.imgur.com/Do5DzJe.png)       | ![Insigne BCSO](https://i.imgur.com/rLt6eVM.png)       |
 | Localisation LSPD                                      | Localisation BCSO                                      |
 | ![Localisation LSPD](https://i.imgur.com/Sy1lh1B.jpeg) | ![Localisation BCSO](https://i.imgur.com/Tfcsbid.jpeg) |
 | Vinewood Boulevard, Los santos                         | Alhambra Drive, Sandy Shores                           |
