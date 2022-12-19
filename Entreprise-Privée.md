@@ -86,7 +86,7 @@ _Une fois la citerne remplie, l’action se termine et direction la raffinerie._
 ![Raffinerie](https://i.imgur.com/uloPUSr.jpeg)
 
 - Les zones pour transformer sont les 3 citernes numérotées 1, 2 et 3. <br>
-- Une fois connecté, le joueur doit attendre 4 minutes pour que la citerne se remplisse de **Pétrole conditionné** et de **Résidus de pétrole lourd conditionnés** à la place du **Pétrole Brut**.<br>
+- Une fois connecté, le joueur doit attendre 4 minutes pour que la citerne se remplisse de **Pétrole conditionné** et de **Résidu de pétrole lourd conditionnés** à la place du **Pétrole Brut**.<br>
 
 _Une fois la citerne remplie, l’action se termine et direction les bureaux de l'entreprise._ <br>
 
@@ -115,7 +115,7 @@ _Une fois la citerne remplie, l’action se termine et direction les bureaux de 
 - Cet objet permet de remplir les hélicoptères à la main, mais ne permet pas de remplir les stations. <br>
 - Échange _3x Kérosène conditionné_ pour _1x Bidon de Kérosène_ lors de la confection. <br><br>
 
-**Résidus de pétrole lourd conditionnés** <br>
+**Résidu de pétrole lourd conditionnés** <br>
 
 - Peut-être stocker dans le coffre d’entreprise, mais doit être amené à l’entreprise BlueBird afin de s’en débarrasser. <br>
 - L’objet ne sert à rien d’autre hormis créer un circuit ouvert avec une autre entreprise. <br><br>
@@ -149,9 +149,9 @@ La station est désormais remplie, rendez-vous à la suivante !
 **Description :** Pétrole brut, conditionné pour le transport ou pour être utilisé comme carburant. <br>
 **Poids :** 1.6 kg par Unité <br> <br>
 
-![Résidus de pétrole lourd conditionnés](https://i.imgur.com/lB1TqW4.png) <br>
-**Nom :** Résidus de pétrole lourd conditionnés <br>
-**Description :** Du résidu polluants prêt à être livré à BlueBird. <br>
+![Résidu de pétrole lourd conditionnés](https://i.imgur.com/lB1TqW4.png) <br>
+**Nom :** Résidu de pétrole lourd conditionnés <br>
+**Description :** Du résidu polluant prêt à être livré à BlueBird. <br>
 **Poids :** 0.3 kg par Unité <br> <br>
 
 ![Carburant conditionné](https://i.imgur.com/71fVwPe.png) <br>
@@ -186,7 +186,7 @@ La station est désormais remplie, rendez-vous à la suivante !
 - Chaque Station possède une capacité de 2000 Litres de Carburant ou Kérosène. <br>
 - Chaque entreprise possède une à deux stations. <br>
 
-**Chaque station y est numérotée** <br>
+**Chaque station y est numérotée :** <br>
 
 - Stations du Nord : de 1 à 12 & la 28.
 - Stations du Sud : de 13 à 27.
