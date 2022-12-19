@@ -144,7 +144,7 @@
 | ---------------------------------------------------------- | ---------------------------------------------------------- |
 | ![Prise de service LSPD](https://i.imgur.com/2G5FJJu.jpeg) | ![Prise de service BCSO](https://i.imgur.com/Z4I6jSE.jpeg) |
 
-</div> <br> <br>
+</div> <br>
 
 ### Vestiaire
 
@@ -177,6 +177,19 @@
 - Tous les items de type armes peuvent y être stockés.
 - Également, le gunsmith est accessible via l’armurerie.
 - La limite de stockage est fixée par les Admin.
+
+### Stockage
+
+- Pour accéder au stockage il faut effectuer un bTarget avec le 3èmes oeil sur les coffres spécifique. <br>
+- Les coffres servent à stocker les armes, munitions, radio et autres objets de services. <br>
+
+<div dir="ltr" style="margin-left:0pt;" align="center">
+
+| LSPD                                               | BCSO                                               |
+| -------------------------------------------------- | -------------------------------------------------- |
+| ![Stockage LSPD](https://i.imgur.com/2G5FJJu.jpeg) | ![Stockage BCSO](https://i.imgur.com/Z4I6jSE.jpeg) |
+
+</div>
 
 </b>
 
