@@ -221,8 +221,8 @@
 
 | LSMC                                                                |
 | ------------------------------------------------------------------- |
-| ![Shop Patron LSMC](https://i.imgur.com/2G5FJJu.jpeg)               |
-| Armoire basse dans le bureau du CoP situé au dernier étage du poste |
+| ![Shop Patron LSMC](https://i.imgur.com/JCN5txS.png)               |
+| Commode noir dans le bureau de la direction |
 
 </div> <br> <br>
 
@@ -231,17 +231,22 @@
 
 | LSPD & BCSO         | Description                                                                               | Code admin     |
 | ------------------- | ----------------------------------------------------------------------------------------- | -------------- |
-| Gilet pare-balles   | Gilet par balle utilisable pour se protéger des balles, ajoute une armure au joueur.      | armor          |
+| Gilet pare-balles   | Gilet pare-balle utilisable pour se protéger des balles, ajoute une armure au joueur.     | armor          |
 | Radio               | Radio courte porter.                                                                      | radio          |
-| Menottes de police  | Permet de menotter un autre joueurs par un bTarget.                                       | handcuffs      |
-| Clé de menotte      | Permet de libérer un joueur menotté.                                                      | handcuffs_key  |
-| Cône de circulation | Permet de poser un cône de circulation lumineux au sol. (Par menu F3)                     | cone           |
-| Herse               | Permet de poser une herse qui crève les pneus des véhicules roulant dessus. (Par menu F3) | spike          |
-| Barrière            | Permet de poser une barrière de police. (Par menu F3)                                     | police_barrier |
-| Lampe de poche      |                                                                                           |                |
-| Matraque            |                                                                                           |                |
-| Tazer               |                                                                                           |                |
-| Tenue               | Permet au joueur de se changer n'importe ou pour remettre l'uniforme de police            |                |
+| Antibiotique  | Objet consommable qui permet de soigner une intoxication alimentaire. | antibiotic|
+| Antidouleur      | Objet consommable qui permet de soigner un mal de dos| painkiller  |
+| Tenue               | Permet au joueur de se changer n'importe où pour remettre l'uniforme du LSMC.            |                |
+| Défibrillateur | Objet consommable qui permet de réanimer un joueur, objet utilisable par n’importe quel joueur. |defibrillator|
+| Poche vide| Objet consommable qui permet de collecter du sang sur un joueur, se transforme en poche de sang une fois remplie.|empty_bloodbag|
+| Poche de sang               | Objet consommable qui permet de réanimer un joueur            |bloodbag|
+| Trousse de secours               | Consommable utilisable avec un Btarget pour soigner un joueur, Soigne aussi la grippe.            |firstaid|
+| Pommade               | Objet consommable qui permet de soigner les rougeurs           |pommade|
+| Mouchoir               | Objet consommable qui permet de soigner un rhume            |tissue|
+| Extincteur               | Permet d’éteindre les feux, possède 20 charges, disparaît une fois toutes les charges utilisées            |weapon_fireextinguisher|
+| Bâton de marche | Canne, l’utilisation donne automatiquement la démarche “boiteux” au joueur            |walkstick|
+| Poumon | Permet de rendre un Poumon au joueur, une ablation de l'organe doit être faite avant.    |poumon|
+| Rein | Permet de rendre un Rein au joueur, une ablation de l'organe doit être faite avant.          |rein|
+| Foie | Permet de rendre un Foie au joueur, une ablation de l'organe doit être faite avant.           |foie|
 
 </div>
 </b>
