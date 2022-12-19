@@ -22,7 +22,7 @@
 
 ## Description des services publics
 
-- Le Los Santos Police Department (LSPD) et le Blaine County Sheriff’s Office (BCSO) sont les services de police du serveur. <br>
+- Le Los Santos Police Department (LSPD) et le Blaine County Sheriff’s Office (BCSO) sont les services de police de SOZ. <br>
 
 - Ils font appliquer la loi et la justice, mènent des enquêtes, protègent et servent la population de San Andreas.<br>
 
@@ -31,9 +31,10 @@
 ## Structures hiérarchiques
 
 - Les grades sont fixés par les Admin, ainsi que les salaires correspondants. <br>
-- Les effectifs sont limités à 20 maximum par service. <br> <br>
+- Les effectifs sont limités à 20 maximum par service. <br>
+- **Les deux services sont sous la responsabilité du Federal Bureau of Investigation (FBI).** <br>
 
-- Voici la liste des grades, du plus gradé au moins gradé : <br>
+**Liste des grades, du plus gradé au moins gradé :** <br>
 
 | LSPD            | BCSO           |
 | --------------- | -------------- |
@@ -46,13 +47,15 @@
 | Officier        | Junior         |
 | Cadet           |                |
 
-- **Les deux services sont sous la responsabilité du Federal Bureau of Investigation (FBI).** <br> <br>
+<br> <br>
 
 ## Matériels de service
 
 ### Véhicules
 
 - La liste des véhicules est fixée par les Admin ainsi que leurs performances et leurs prix. <br>
+- Chaque véhicule possède deux Fréquences Radio Longue Portée (FLP), réglables via le menu “Véhicule” accessible avec la touche une fois assis au poste conducteur/passager du véhicule. <br>
+- Les 2 TON des sirènes s’activent via la touche directionnelle flèche vers le haut. <br>
 
 <div dir="ltr" style="margin-left:0pt;" align="center">
 
@@ -68,10 +71,7 @@
 | Hélicoptère, Spawncode : _polmav_                  | Hélicoptère, Spawncode : _maverick2_               |
 
 </div>
-
-- Chaque véhicule possède deux Fréquences Radio Longue Portée (FLP), réglables via le menu “Véhicule” accessible avec la touche une fois assis au poste conducteur/passager du véhicule. <br>
-
-- Les 2 TON des sirènes s’activent via la touche directionnelle flèche vers le haut. <br> <br>
+<br> <br>
 
 ### Equipements
 
