@@ -120,15 +120,15 @@
 | Tazer               |                                                                                           |                |
 | Tenue               | Permet au joueur de se changer n'importe ou pour remettre l'uniforme de police            |                |
 
-| BCSO                 | Description             | Code admin          | Icone                                                     |
-| -------------------- | ----------------------- | ------------------- | --------------------------------------------------------- |
-| Revolver lourd MK II | Arme de service du BCSO | weapon_revolver_mk2 | ![Revolver lourd MK II](https://i.imgur.com/2G5FJJu.jpeg) |
-| .357 Magnum          | Munition pour Revolver  | ammo_02             | ![.357 Magnum](https://i.imgur.com/2G5FJJu.jpeg)          |
+| BCSO                 | Description             | Code admin          | Icone                                                    |
+| -------------------- | ----------------------- | ------------------- | -------------------------------------------------------- |
+| Revolver lourd MK II | Arme de service du BCSO | weapon_revolver_mk2 | ![Revolver lourd MK II](https://i.imgur.com/1oS5VR1.png) |
+| .357 Magnum          | Munition pour Revolver  | ammo_02             | ![.357 Magnum](https://i.imgur.com/43OJvWk.png)          |
 
-| LSPD           | Description             | Code admin        | Icone                                               |
-| -------------- | ----------------------- | ----------------- | --------------------------------------------------- |
-| Pistolet MK II | Arme de service du LSPD | weapon_pistol_mk2 | ![Pistolet MK II](https://i.imgur.com/2G5FJJu.jpeg) |
-| 9x19 AP        | Munition pour Pistolet  | ammo_01           | ![9x19 AP](https://i.imgur.com/2G5FJJu.jpeg)        |
+| LSPD           | Description             | Code admin        | Icone                                              |
+| -------------- | ----------------------- | ----------------- | -------------------------------------------------- |
+| Pistolet MK II | Arme de service du LSPD | weapon_pistol_mk2 | ![Pistolet MK II](https://i.imgur.com/3KW47HX.png) |
+| 9x19 AP        | Munition pour Pistolet  | ammo_01           | ![9x19 AP](https://i.imgur.com/yOnWIWa.png)        |
 
 </div>
 </b>
