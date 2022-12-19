@@ -184,11 +184,11 @@
 
 | Intéraction             | Actions                                                                                         | Icone |
 | ----------------------- | ----------------------------------------------------------------------------------------------- | ----- |
-| Acheter un antidouleur  | Donne un antidouleur au joueur, celui-ci peut le consommer comme un antidouleur normal.         |       |
-| Acheter une pommade     | Donne une pommade au joueur, celui-ci peut le consommer comme un antidouleur normal.            |       |
-| Acheter un antibiotique | Donne un antibiotique au joueur, celui-ci peut le consommer comme un antidouleur normal.        |       |
-| Acheter un mouchoir     | Donne un mouchoir au joueur, celui-ci peut le consommer comme un antidouleur normal.            |       |
-| Soins médicaux          | Soigne Totalement le joueur, permet de soigner la grippe et rempalce l'utilisation d'antiacide. |       |
+| Acheter un antidouleur  | Donne un antidouleur au joueur, celui-ci peut le consommer comme un antidouleur normal.         |![antidouleur](https://i.imgur.com/Pos2TDQ.png)|
+| Acheter une pommade     | Donne une pommade au joueur, celui-ci peut le consommer comme un antidouleur normal.            |![pommade](https://i.imgur.com/EwHv8IB.png)|
+| Acheter un antibiotique | Donne un antibiotique au joueur, celui-ci peut le consommer comme un antidouleur normal.        |![antibiotique](https://i.imgur.com/dxb4lrZ.png)|
+| Acheter un mouchoir     | Donne un mouchoir au joueur, celui-ci peut le consommer comme un antidouleur normal.            |![mouchoir](https://i.imgur.com/t3eSWAq.png)|
+| Soins médicaux          | Soigne Totalement le joueur, permet de soigner la grippe et rempalce l'utilisation d'antiacide. |![soin](https://i.imgur.com/FZSQWqc.png)|
 
 </div>
 
