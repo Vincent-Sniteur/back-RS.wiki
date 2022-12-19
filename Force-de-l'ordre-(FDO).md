@@ -54,7 +54,7 @@
 ### Véhicules
 
 - La liste des véhicules est fixée par les Admin ainsi que leurs performances et leurs prix. <br>
-- Chaque véhicule possède deux Fréquences Radio Longue Portée (FLP), réglables via le menu “Véhicule” accessible avec la touche une fois assis au poste conducteur/passager du véhicule. <br>
+- Chaque véhicule possède deux Fréquences Radio Longue Portée (FLP), réglables via le menu **“Véhicule”** accessible avec la touche **DEBUT** une fois assis au poste conducteur/passager du véhicule. <br>
 - Les 2 TON des sirènes s’activent via la touche directionnelle flèche vers le haut. <br>
 
 <div dir="ltr" style="margin-left:0pt;" align="center">
@@ -86,6 +86,7 @@
 </div> <br> <br>
 
 - Liste des équipements achetables via le magasin entreprise :
+<div dir="ltr" style="margin-left:0pt;" align="center">
 
 | LSPD & BCSO         | Description                                                                               | Code admin     |
 | ------------------- | ----------------------------------------------------------------------------------------- | -------------- |
@@ -101,6 +102,7 @@
 | Tazer               |                                                                                           |                |
 | Tenue               | Permet au joueur de se changer n'importe ou pour remettre l'uniforme de police            |                |
 
+</div>
 </b>
 
 <!--END FDO -->
