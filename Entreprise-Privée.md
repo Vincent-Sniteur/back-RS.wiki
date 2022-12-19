@@ -62,7 +62,7 @@ _**Récolte > Transformation > Distribution**_ <br>
 
 - Deux points de récolte sont disponibles, au nord dans le désert de Sandy Shores et au sud a Murrieta. <br>
 
-- Ses points sont limités à une utilisation maximum journalière et afficher au joueurs par un affichage. <br>
+- Ses points sont limités à une utilisation maximum journalière et afficher aux joueurs par un affichage. <br>
 
 ### Récolte de pétrole brut
 
