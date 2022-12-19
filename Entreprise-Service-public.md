@@ -107,5 +107,104 @@
 
 <!--END FDO -->
 
+<!-- Start LSMC -->
+
+<b style="font-weight:normal;" id="docs-internal-guid-e6e82f72-7fff-7f1d-e9e6-935695ddb79b">
+<h1 dir="ltr" style="line-height:1.38;text-align: center;margin-top:20pt;margin-bottom:6pt;">
+<span style="font-size:20pt;font-family:Arial;color:#000000;background-color:transparent;font-weight:400;font-style:normal;font-variant:normal;text-decoration:none;vertical-align:baseline;white-space:pre;white-space:pre-wrap;">LSMC - Los Santos Medical Center</span>
+</h1>
+
+<div dir="ltr" style="margin-left:0pt;" align="center">
+
+| Logo                                          | Bâtiment     | Localisation |
+| --------------------------------------------- | ------------ | ------------ |
+| ![Logo LSMC](https://i.imgur.com/BMSaiNE.png) | construction |              |
+
+</div>
+
+## Description des services publics
+
+- x
+- x
+- x <br> <br>
+
+## Structures hiérarchiques
+
+- Les grades sont fixés par les Admin, ainsi que les salaires correspondants. <br>
+- Les effectifs sont limités à 20 maximum par service. <br>
+
+**Liste des grades, du plus gradé au moins gradé :** <br>
+
+| Grades |
+| ------ |
+| x      |
+| x      |
+| x      |
+| x      |
+| x      |
+| x      |
+| x      |
+| x      |
+
+<br> <br>
+
+## Matériels de service
+
+### Véhicules
+
+- La liste des véhicules est fixée par les Admin ainsi que leurs performances et leurs prix. <br>
+- Chaque véhicule possède deux Fréquences Radio Longue Portée (FLP), réglables via le menu **“Véhicule”** accessible avec la touche **DEBUT** une fois assis au poste conducteur/passager du véhicule. <br>
+- Les 2 TON des sirènes s’activent via la touche directionnelle flèche vers le haut. <br>
+
+<div dir="ltr" style="margin-left:0pt;" align="center">
+
+| LSPD                                               |
+| -------------------------------------------------- |
+| ![Vehicule LSPD](https://i.imgur.com/QlgJXGG.jpeg) |
+| Buffalo STX, Spawncode : _police5_                 |
+| ![Vehicule LSPD](https://i.imgur.com/9817PnA.jpeg) |
+| SUV Scoot, Spawncode : _police6_                   |
+| ![Vehicule LSPD](https://i.imgur.com/pu54gla.jpeg) |
+| Moto, Spawncode : _policeb2_                       |
+| ![Vehicule LSPD](https://i.imgur.com/WMSsMcZ.jpeg) |
+| Hélicoptère, Spawncode : _polmav_                  |
+
+</div>
+<br> <br>
+
+### Equipements
+
+- Un magasin entreprise est disponible pour le service, accessible avec le 3èmes oeil (touche “alt” par défaut) : <br>
+<div dir="ltr" style="margin-left:0pt;" align="center">
+
+| LSPD                                                                |
+| ------------------------------------------------------------------- |
+| ![Shop Patron LSPD](https://i.imgur.com/2G5FJJu.jpeg)               |
+| Armoire basse dans le bureau du CoP situé au dernier étage du poste |
+
+</div> <br> <br>
+
+- Liste des équipements achetables via le magasin entreprise :
+<div dir="ltr" style="margin-left:0pt;" align="center">
+
+| LSPD & BCSO         | Description                                                                               | Code admin     |
+| ------------------- | ----------------------------------------------------------------------------------------- | -------------- |
+| Gilet pare-balles   | Gilet par balle utilisable pour se protéger des balles, ajoute une armure au joueur.      | armor          |
+| Radio               | Radio courte porter.                                                                      | radio          |
+| Menottes de police  | Permet de menotter un autre joueurs par un bTarget.                                       | handcuffs      |
+| Clé de menotte      | Permet de libérer un joueur menotté.                                                      | handcuffs_key  |
+| Cône de circulation | Permet de poser un cône de circulation lumineux au sol. (Par menu F3)                     | cone           |
+| Herse               | Permet de poser une herse qui crève les pneus des véhicules roulant dessus. (Par menu F3) | spike          |
+| Barrière            | Permet de poser une barrière de police. (Par menu F3)                                     | police_barrier |
+| Lampe de poche      |                                                                                           |                |
+| Matraque            |                                                                                           |                |
+| Tazer               |                                                                                           |                |
+| Tenue               | Permet au joueur de se changer n'importe ou pour remettre l'uniforme de police            |                |
+
+</div>
+</b>
+
+<!--END LSMC -->
+
 </body>
 </html>
