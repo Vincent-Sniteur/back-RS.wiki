@@ -150,6 +150,31 @@
 
 ## Matériels de service
 
+### PNJ Entreprise
+
+- Le LSMC est une entreprise possédant un PNJ (Personnage Non Joueur).
+- Le PNJ est un médecin qui se trouve dans l'accueil de l'hopital, il permet de dispenser des soins médicaux, en cas d’absence de médecin sur l’île. <br>
+- Il possède plusieurs interactions, toutes accessible via le B-Target (Alt sur lui). <br>
+
+<div dir="ltr" style="margin-left:0pt;" align="center">
+
+| Le PNJ Docteur du LSMC ( Amandine )           |
+| --------------------------------------------- |
+| ![PNJ LSMC](https://i.imgur.com/0Z7Z7Zg.jpeg) |
+
+</div>
+<div dir="ltr" style="margin-left:0pt;" align="center">
+
+| Intéraction             | Actions                                                                                         | Icone |
+| ----------------------- | ----------------------------------------------------------------------------------------------- | ----- |
+| Acheter un antidouleur  | Donne un antidouleur au joueur, celui-ci peut le consommer comme un antidouleur normal.         |       |
+| Acheter une pommade     | Donne une pommade au joueur, celui-ci peut le consommer comme un antidouleur normal.            |       |
+| Acheter un antibiotique | Donne un antibiotique au joueur, celui-ci peut le consommer comme un antidouleur normal.        |       |
+| Acheter un mouchoir     | Donne un mouchoir au joueur, celui-ci peut le consommer comme un antidouleur normal.            |       |
+| Soins médicaux          | Soigne Totalement le joueur, permet de soigner la grippe et rempalce l'utilisation d'antiacide. |       |
+
+</div>
+
 ### Véhicules
 
 - La liste des véhicules est fixée par les Admin ainsi que leurs performances et leurs prix. <br>
