@@ -7,11 +7,17 @@
 <span style="font-size:20pt;font-family:Arial;color:#000000;background-color:transparent;font-weight:400;font-style:normal;font-variant:normal;text-decoration:none;vertical-align:baseline;white-space:pre;white-space:pre-wrap;">- Toute les entreprises</span>
 </h1>
 
-<div dir="ltr" style="margin-left:0pt;" align="center">
+<div dir="ltr" align="center">
 
-| MTP - Michel Transport Petrol                                                                                                                          | CJR - CarlJR Service                                                                                                                                   | CM - Château Marius                                                                                                                                    |
-| ------------------------------------------------------------------------------------------------------------------------------------------------------ | ------------------------------------------------------------------------------------------------------------------------------------------------------ | ------------------------------------------------------------------------------------------------------------------------------------------------------ |
-| [![Logo MTP](https://i.imgur.com/BMSaiNE.png)](https://github.com/Vincent-Sniteur/back-RS/wiki/Entreprise-Priv%C3%A9e#--mtp---michel-transport-petrol) | [![Logo MTP](https://i.imgur.com/BMSaiNE.png)](https://github.com/Vincent-Sniteur/back-RS/wiki/Entreprise-Priv%C3%A9e#--mtp---michel-transport-petrol) | [![Logo MTP](https://i.imgur.com/BMSaiNE.png)](https://github.com/Vincent-Sniteur/back-RS/wiki/Entreprise-Priv%C3%A9e#--mtp---michel-transport-petrol) |
+| MTP - Michel Transport Petrol | CJR - CarlJR Service | CM - Château Marius | TN - Twitch News | FFS - Fight For Style | BB - Blue Bird | UPW - Unexpected Power & Water | PAWL - Pipe And Wooden Leg | NG - New Gahray | BAUN - Bahama Unicorn |
+| ----------------------------- | -------------------- | ------------------- | ---------------- | --------------------- | -------------- | ------------------------------ | -------------------------- | --------------- | --------------------- |
+| Logo MTP                      | Logo CJR             | Logo CM             | Logo TN          | Logo FFS              | Logo BB        | Logo UPW                       | Logo PAWL                  | Logo NG         | Logo BAUN             |
+
+<!-- | Logo MTP| Logo CJR|Logo CM |Logo TN |
+| FFS - Fight For Style | BB - Blue Bird | UPW - Unexpected Power & Water | PAWL - Pipe And Wooden Leg | NG - New Gahray |
+| Logo FFS | Logo UPW | Logo PAWL | Logo NG|
+| BAUN - Bahama Unicorn | | | |
+| ![Logo BAUN](https://i.imgur.com/BMSaiNE.png)]()| | | | -->
 
 </div>
 
