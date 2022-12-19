@@ -9,13 +9,13 @@
 
 <div dir="ltr" align="center">
 
-| MTP                                                                         | CJR                                                                        | CM                                                               | TN                                           | FFS                                                                          |
-| --------------------------------------------------------------------------- | -------------------------------------------------------------------------- | ---------------------------------------------------------------- | -------------------------------------------- | ---------------------------------------------------------------------------- |
-| [![MTP](https://i.imgur.com/BMSaiNE.png)](#--mtp---michel-transport-petrol) | [![CJR](https://i.imgur.com/n2alQ4a.png)](#--carljr---carl-junior-service) | [![CM](https://i.imgur.com/XLi0FRv.png)](#--cm---château-marius) | [![TN](x)](#--mtp---michel-transport-petrol) | [![FFS](https://i.imgur.com/7pAQBIq.png)](#--mtp---michel-transport-petrol/) |
+| MTP                                                                         | CJR                                                                        | CM                                                               | TN                              | FFS                                                                 |
+| --------------------------------------------------------------------------- | -------------------------------------------------------------------------- | ---------------------------------------------------------------- | ------------------------------- | ------------------------------------------------------------------- |
+| [![MTP](https://i.imgur.com/BMSaiNE.png)](#--mtp---michel-transport-petrol) | [![CJR](https://i.imgur.com/n2alQ4a.png)](#--carljr---carl-junior-service) | [![CM](https://i.imgur.com/XLi0FRv.png)](#--cm---château-marius) | [![TN](x)](#--tn---twitch-news) | [![FFS](https://i.imgur.com/7pAQBIq.png)](#--ffs---fight-for-style) |
 
-| BB                                                                          | UPW                                                                          | PAWL                                                                          | NG                                                                          | BAUN                                                                          |
-| --------------------------------------------------------------------------- | ---------------------------------------------------------------------------- | ----------------------------------------------------------------------------- | --------------------------------------------------------------------------- | ----------------------------------------------------------------------------- |
-| [![BB](https://i.imgur.com/XjVOZjS.png)](#--mtp---michel-transport-petrol/) | [![UPW](https://i.imgur.com/oYBxIdo.png)](#--mtp---michel-transport-petrol/) | [![PAWL](https://i.imgur.com/4bWdf80.png)](#--mtp---michel-transport-petrol/) | [![NG](https://i.imgur.com/nreyTsk.png)](#--mtp---michel-transport-petrol/) | [![BAUN](https://i.imgur.com/vzeqA6S.png)](#--mtp---michel-transport-petrol/) |
+| BB                                                          | UPW                                                                          | PAWL                                                                          | NG                                                                          | BAUN                                                                          |
+| ----------------------------------------------------------- | ---------------------------------------------------------------------------- | ----------------------------------------------------------------------------- | --------------------------------------------------------------------------- | ----------------------------------------------------------------------------- |
+| [![BB](https://i.imgur.com/XjVOZjS.png)](#--bb---blue-bird) | [![UPW](https://i.imgur.com/oYBxIdo.png)](#--mtp---michel-transport-petrol/) | [![PAWL](https://i.imgur.com/4bWdf80.png)](#--mtp---michel-transport-petrol/) | [![NG](https://i.imgur.com/nreyTsk.png)](#--mtp---michel-transport-petrol/) | [![BAUN](https://i.imgur.com/vzeqA6S.png)](#--mtp---michel-transport-petrol/) |
 
 </div>
 </b>
@@ -277,7 +277,8 @@ La station est désormais remplie, rendez-vous à la suivante !
 
 **Code du véhicule :** dynasty2 <br>
 
-- Utilisé exclusivement pour des objets liés a l’entreprise MTP. <br> <br>
+- Taxi utilisé pour les déplacements et le transport de joueurs. <br>
+- L'horodateur peu seulement être activé dans se véhicule. <br>
 
 ![Hélico CarlJR](https://i.imgur.com/E78IB7W.png) <br>
 **Hélicptère CarlJR** <br>
@@ -315,20 +316,129 @@ La station est désormais remplie, rendez-vous à la suivante !
 
 ## Véhicules
 
-![Dynasty CarlJR](https://i.imgur.com/E78IB7W.png) <br>
-**Dynasty ( Taxi )** <br>
+![x x](x) <br>
+**xxxxx** <br>
 
-**Code du véhicule :** dynasty2 <br>
+**Code du véhicule :** x <br>
 
-- Utilisé exclusivement pour des objets liés a l’entreprise MTP. <br> <br>
-
-![Hélico CarlJR](https://i.imgur.com/E78IB7W.png) <br>
-**Hélicptère CarlJR** <br>
-
-**Code du véhicule :** ?? <br>
+- xxxxxxxxxxxxxxxxxxxxxxx. <br> <br>
 
 </b>
 <!--END CM -->
+
+<!--START TN -->
+
+<b style="font-weight:normal;" id="docs-internal-guid-e6e82f72-7fff-7f1d-e9e6-935695ddb79b">
+<h1 dir="ltr" style="line-height:1.38;text-align: center;margin-top:20pt;margin-bottom:6pt;">
+<span style="font-size:20pt;font-family:Arial;color:#000000;background-color:transparent;font-weight:400;font-style:normal;font-variant:normal;text-decoration:none;vertical-align:baseline;white-space:pre;white-space:pre-wrap;">- TN - Twitch News</span>
+</h1>
+
+<div dir="ltr" style="margin-left:0pt;" align="center">
+
+| Logo | Bâtiment                                        | Localisation                                        |
+| ---- | ----------------------------------------------- | --------------------------------------------------- |
+|      | ![Batiment TN](https://i.imgur.com/dFTzlH4.png) | ![Localisation TN](https://i.imgur.com/V49BPnJ.png) |
+
+</div>
+
+## Description de l’entreprise
+
+- xxxx <br>
+- xxx <br> <br>
+
+## Le Travail
+
+![Menu F3](https://i.imgur.com/2S95UWw.png) <br>
+
+- Menu F3 du métier <br>
+
+## Véhicules
+
+![x x](x) <br>
+**xxxxx** <br>
+
+**Code du véhicule :** x <br>
+
+- xxxxxxxxxxxxxxxxxxxxxxx. <br> <br>
+
+</b>
+<!--END TN -->
+
+<!--START FFS -->
+
+<b style="font-weight:normal;" id="docs-internal-guid-e6e82f72-7fff-7f1d-e9e6-935695ddb79b">
+<h1 dir="ltr" style="line-height:1.38;text-align: center;margin-top:20pt;margin-bottom:6pt;">
+<span style="font-size:20pt;font-family:Arial;color:#000000;background-color:transparent;font-weight:400;font-style:normal;font-variant:normal;text-decoration:none;vertical-align:baseline;white-space:pre;white-space:pre-wrap;">- FFS - Fight For Style</span>
+</h1>
+
+<div dir="ltr" style="margin-left:0pt;" align="center">
+
+| Logo | Bâtiment                                         | Localisation                                         |
+| ---- | ------------------------------------------------ | ---------------------------------------------------- |
+|      | ![Batiment FFS](https://i.imgur.com/dFTzlH4.png) | ![Localisation FFS](https://i.imgur.com/V49BPnJ.png) |
+
+</div>
+
+## Description de l’entreprise
+
+- xxxx <br>
+- xxx <br> <br>
+
+## Le Travail
+
+![Menu F3](https://i.imgur.com/2S95UWw.png) <br>
+
+- Menu F3 du métier <br>
+
+## Véhicules
+
+![x x](x) <br>
+**xxxxx** <br>
+
+**Code du véhicule :** x <br>
+
+- xxxxxxxxxxxxxxxxxxxxxxx. <br> <br>
+
+</b>
+<!--END FFS -->
+
+<!--START BB -->
+
+<b style="font-weight:normal;" id="docs-internal-guid-e6e82f72-7fff-7f1d-e9e6-935695ddb79b">
+<h1 dir="ltr" style="line-height:1.38;text-align: center;margin-top:20pt;margin-bottom:6pt;">
+<span style="font-size:20pt;font-family:Arial;color:#000000;background-color:transparent;font-weight:400;font-style:normal;font-variant:normal;text-decoration:none;vertical-align:baseline;white-space:pre;white-space:pre-wrap;">- BB - Blue Bird</span>
+</h1>
+
+<div dir="ltr" style="margin-left:0pt;" align="center">
+
+| Logo | Bâtiment                                        | Localisation                                        |
+| ---- | ----------------------------------------------- | --------------------------------------------------- |
+|      | ![Batiment BB](https://i.imgur.com/dFTzlH4.png) | ![Localisation BB](https://i.imgur.com/V49BPnJ.png) |
+
+</div>
+
+## Description de l’entreprise
+
+- xxxx <br>
+- xxx <br> <br>
+
+## Le Travail
+
+![Menu F3](https://i.imgur.com/2S95UWw.png) <br>
+
+- Menu F3 du métier <br>
+
+## Véhicules
+
+![x x](x) <br>
+**xxxxx** <br>
+
+**Code du véhicule :** x <br>
+
+- xxxxxxxxxxxxxxxxxxxxxxx. <br> <br>
+
+</b>
+<!--END BB -->
 
 </body>
 </html>
