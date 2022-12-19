@@ -11,7 +11,7 @@
 
 | Force de L'ordre - FDO                                                                    | Los Santos Medical Center                                                       | Stonk                                                                            |
 | ----------------------------------------------------------------------------------------- | ------------------------------------------------------------------------------- | -------------------------------------------------------------------------------- |
-| [![LSPD & BCSO](https://i.imgur.com/vHwXet4.png)](#--forces-de-lordre-fdo---lspd-et-bcso) | [![LSMC](https://i.imgur.com/BMSaiNE.png)](#--lsmc---los-santos-medical-center) | [![Stonk](https://i.imgur.com/Y8IY4QP.png)](#--lsmc---los-santos-medical-center) |
+| [![LSPD & BCSO](https://i.imgur.com/vHwXet4.png)](#--forces-de-lordre-fdo---lspd-et-bcso) | [![LSMC](https://i.imgur.com/4oTkQwG.png)](#--lsmc---los-santos-medical-center) | [![Stonk](https://i.imgur.com/Y8IY4QP.png)](#--lsmc---los-santos-medical-center) |
 
 </div>
 </b>
@@ -136,7 +136,7 @@
 
 | Logo                                          | Bâtiment     | Localisation |
 | --------------------------------------------- | ------------ | ------------ |
-| ![Logo LSMC](https://i.imgur.com/BMSaiNE.png) | construction |              |
+| ![Logo LSMC](https://i.imgur.com/4oTkQwG.png) | construction |              |
 
 </div>
 
