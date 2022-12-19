@@ -136,7 +136,7 @@
 
 | Logo                                          | Bâtiment     | Localisation                                   |
 | --------------------------------------------- | ------------ | ---------------------------------------------- |
-| ![Logo LSMC](https://i.imgur.com/4oTkQwG.png) | construction | ![local-lsmc](https://i.imgur.com/mojHYOt.png) |
+| ![Logo LSMC](https://i.imgur.com/4oTkQwG.png) | ![batiment-lsmc](https://i.imgur.com/goXe8Ba.png) | ![local-lsmc](https://i.imgur.com/mojHYOt.png) |
 
 </div>
 
@@ -149,20 +149,19 @@
 ## Structures hiérarchiques
 
 - Les grades sont fixés par les Admin, ainsi que les salaires correspondants. <br>
-- Les effectifs sont limités à 20 maximum par service. <br>
+- Les effectifs sont limités à 25 maximum par service. <br>
 
 **Liste des grades, du plus gradé au moins gradé :** <br>
 
 | Grades |
 | ------ |
-| x      |
-| x      |
-| x      |
-| x      |
-| x      |
-| x      |
-| x      |
-| x      |
+| Directeur |
+| Adjoint      |
+| Responsable      |
+| Spécialiste|
+| Titulaire      |
+| Résident      |
+| Interne      |
 
 <br> <br>
 
@@ -178,7 +177,7 @@
 
 | Le PNJ Docteur du LSMC ( Amandine )           |
 | --------------------------------------------- |
-| ![PNJ LSMC](https://i.imgur.com/0Z7Z7Zg.jpeg) |
+| ![PNJ LSMC](https://i.imgur.com/nAqCxrB.jpeg) |
 
 </div>
 <div dir="ltr" style="margin-left:0pt;" align="center">
@@ -201,15 +200,15 @@
 
 <div dir="ltr" style="margin-left:0pt;" align="center">
 
-| LSPD                                               |
+| Liste des véhicules                                               |
 | -------------------------------------------------- |
-| ![Vehicule LSMC](https://i.imgur.com/QlgJXGG.jpeg) |
+| ![Vehicule LSMC](https://i.imgur.com/itQx2g4.png) |
 | Granger, Spawncode : _ambcar_                      |
-| ![Vehicule LSMC](https://i.imgur.com/9817PnA.jpeg) |
+| ![Vehicule LSMC](https://i.imgur.com/KG0mR8V.png) |
 | Ambulance, Spawncode : _ambulance_                 |
-| ![Vehicule LSMC](https://i.imgur.com/pu54gla.jpeg) |
+| ![Vehicule LSMC](https://i.imgur.com/trZNjws.png) |
 | Camion de Pompier, Spawncode : _firetruk_          |
-| ![Vehicule LSMC](https://i.imgur.com/WMSsMcZ.jpeg) |
+| ![Vehicule LSMC](https://i.imgur.com/vvR8Ig4.png) |
 | Hélicoptère, Spawncode : _polmav_                  |
 
 </div>
