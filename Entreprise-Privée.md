@@ -30,9 +30,9 @@
 
 <div dir="ltr" style="margin-left:0pt;" align="center">
 
-| Logo                                         | Bâtiment          | Localisation |
-| -------------------------------------------- | ----------------- | ------------ |
-| ![Logo MTP](https://i.imgur.com/BMSaiNE.png) | En reconstruction |              |
+| Logo                                         | Bâtiment          | Localisation                                         |
+| -------------------------------------------- | ----------------- | ---------------------------------------------------- |
+| ![Logo MTP](https://i.imgur.com/BMSaiNE.png) | En reconstruction | ![Localisation-mtp](https://i.imgur.com/ChG0FW4.png) |
 
 </div>
 
@@ -335,9 +335,9 @@ La station est désormais remplie, rendez-vous à la suivante !
 
 <div dir="ltr" style="margin-left:0pt;" align="center">
 
-| Logo         | Bâtiment         | Localisation         |
-| ------------ | ---------------- | -------------------- |
-| ![Logo TN]() | ![Batiment TN]() | ![Localisation TN]() |
+| Logo         | Bâtiment         | Localisation                                        |
+| ------------ | ---------------- | --------------------------------------------------- |
+| ![Logo TN]() | ![Batiment TN]() | ![Localisation TN](https://i.imgur.com/dTUBQ98.png) |
 
 </div>
 
@@ -373,9 +373,9 @@ La station est désormais remplie, rendez-vous à la suivante !
 
 <div dir="ltr" style="margin-left:0pt;" align="center">
 
-| Logo                                         | Bâtiment          | Localisation          |
-| -------------------------------------------- | ----------------- | --------------------- |
-| ![Logo FFS](https://i.imgur.com/7pAQBIq.png) | ![Batiment FFS]() | ![Localisation FFS]() |
+| Logo                                         | Bâtiment          | Localisation                                         |
+| -------------------------------------------- | ----------------- | ---------------------------------------------------- |
+| ![Logo FFS](https://i.imgur.com/7pAQBIq.png) | ![Batiment FFS]() | ![Localisation FFS](https://i.imgur.com/5nbgUT8.png) |
 
 </div>
 
