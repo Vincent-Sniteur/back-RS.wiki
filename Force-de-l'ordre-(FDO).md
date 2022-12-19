@@ -52,26 +52,57 @@
 
 ### Véhicules
 
-- La liste des véhicules est fixée par les Admin ainsi que leurs performances et leurs prix.
-
-**Voici la liste des véhicules par service :** <br>
+- La liste des véhicules est fixée par les Admin ainsi que leurs performances et leurs prix. <br>
 
 <div dir="ltr" style="margin-left:0pt;" align="center">
 
 | LSPD                                               | BCSO                                               |
 | -------------------------------------------------- | -------------------------------------------------- |
-| ![Batiment LSPD](https://i.imgur.com/QlgJXGG.jpeg) | ![Batiment BCSO](https://i.imgur.com/HqUuC8h.jpeg) |
+| ![Vehicule LSPD](https://i.imgur.com/QlgJXGG.jpeg) | ![Vehicule BCSO](https://i.imgur.com/HqUuC8h.jpeg) |
 | Buffalo STX, Spawncode : _police5_                 | Dodge Charger, Spawncode : _sheriffdodge_          |
-| ![Batiment LSPD](https://i.imgur.com/9817PnA.jpeg) | ![Batiment BCSO](https://i.imgur.com/ZiVPG9S.jpeg) |
+| ![Vehicule LSPD](https://i.imgur.com/9817PnA.jpeg) | ![Vehicule BCSO](https://i.imgur.com/ZiVPG9S.jpeg) |
 | SUV Scoot, Spawncode : _police6_                   | Caracara, Spawncode : _sheriffcara_                |
-| ![Batiment LSPD](https://i.imgur.com/pu54gla.jpeg) | ![Batiment BCSO](https://i.imgur.com/IHZQjx9.jpeg) |
+| ![Vehicule LSPD](https://i.imgur.com/pu54gla.jpeg) | ![Vehicule BCSO](https://i.imgur.com/IHZQjx9.jpeg) |
 | Moto, Spawncode : _policeb2_                       | Moto, Spawncode : _sheriffb_                       |
-| ![Batiment LSPD](https://i.imgur.com/WMSsMcZ.jpeg) | ![Batiment BCSO](https://i.imgur.com/gRoEwGG.jpeg) |
+| ![Vehicule LSPD](https://i.imgur.com/WMSsMcZ.jpeg) | ![Vehicule BCSO](https://i.imgur.com/gRoEwGG.jpeg) |
 | Hélicoptère, Spawncode : _polmav_                  | Hélicoptère, Spawncode : _maverick2_               |
 
 </div>
 
+- Chaque véhicule possède deux Fréquences Radio Longue Portée (FLP), réglables via le menu “Véhicule” accessible avec la touche une fois assis au poste conducteur/passager du véhicule. <br>
+
+- Les 2 TON des sirènes s’activent via la touche directionnelle flèche vers le haut. <br> <br>
+
+### Equipements
+
+- Un magasin entreprise est disponible pour chaque service, accessible avec le 3èmes oeil (touche “alt” par défaut) : <br>
+<div dir="ltr" style="margin-left:0pt;" align="center">
+
+| LSPD                                                                | BCSO                                                               |
+| ------------------------------------------------------------------- | ------------------------------------------------------------------ |
+| ![Shop Patron LSPD](https://i.imgur.com/2G5FJJu.jpeg)               | ![Shop Patron BCSO](https://i.imgur.com/Z4I6jSE.jpeg)              |
+| Armoire basse dans le bureau du CoP situé au dernier étage du poste | Casiers rouges dans le bureau du Sheriff, situé à l’étage du poste |
+
+</div> <br> <br>
+
+- Liste des équipements achetables via le magasin entreprise :
+
+| LSPD & BCSO         | Description                                                                               | Code admin     |
+| ------------------- | ----------------------------------------------------------------------------------------- | -------------- |
+| Gilet pare-balles   | Gilet par balle utilisable pour se protéger des balles, ajoute une armure au joueur.      | armor          |
+| Radio               | Radio courte porter.                                                                      | radio          |
+| Menottes de police  | Permet de menotter un autre joueurs par un bTarget.                                       | handcuffs      |
+| Clé de menotte      | Permet de libérer un joueur menotté.                                                      | handcuffs_key  |
+| Cône de circulation | Permet de poser un cône de circulation lumineux au sol. (Par menu F3)                     | cone           |
+| Herse               | Permet de poser une herse qui crève les pneus des véhicules roulant dessus. (Par menu F3) | spike          |
+| Barrière            | Permet de poser une barrière de police. (Par menu F3)                                     | police_barrier |
+| Lampe de poche      |                                                                                           |                |
+| Matraque            |                                                                                           |                |
+| Tazer               |                                                                                           |                |
+| Tenue               | Permet au joueur de se changer n'importe ou pour remettre l'uniforme de police            |                |
+
 </b>
+
 <!--END FDO -->
 
 </body>
