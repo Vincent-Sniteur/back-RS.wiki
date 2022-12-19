@@ -9,9 +9,9 @@
 
 <div dir="ltr" align="center">
 
-| Force de L'ordre - FDO                                                            | Los Santos Medical Center                                                      |
-| --------------------------------------------------------------------------------- | ------------------------------------------------------------------------------ |
-| [![MTP](https://i.imgur.com/BMSaiNE.png)](#--forces-de-lordre-fdo---lspd-et-bcso) | [![CJR](https://i.imgur.com/BMSaiNE.png)](#--lsmc---los-santos-medical-center) |
+| Force de L'ordre - FDO                                                             | Los Santos Medical Center                                                      |
+| ---------------------------------------------------------------------------------- | ------------------------------------------------------------------------------ |
+| [![LSPD](https://i.imgur.com/vHwXet4.png)](#--forces-de-lordre-fdo---lspd-et-bcso) | [![CJR](https://i.imgur.com/BMSaiNE.png)](#--lsmc---los-santos-medical-center) |
 
 </div>
 </b>
@@ -27,14 +27,14 @@
 
 <div dir="ltr" style="margin-left:0pt;" align="center">
 
-| LSPD                                               | BCSO                                               |
-| -------------------------------------------------- | -------------------------------------------------- |
-| ![Batiment LSPD](https://i.imgur.com/Sy1lh1B.jpeg) | ![Batiment BCSO](https://i.imgur.com/Tfcsbid.jpeg) |
-| Insigne LSPD                                       | Insigne BCSO                                       |
-| ![Batiment LSPD](https://i.imgur.com/Sy1lh1B.jpeg) | ![Batiment BCSO](https://i.imgur.com/Tfcsbid.jpeg) |
-| Localisation LSPD                                  | Localisation BCSO                                  |
-| ![Batiment LSPD](https://i.imgur.com/Sy1lh1B.jpeg) | ![Batiment BCSO](https://i.imgur.com/Tfcsbid.jpeg) |
-| Vinewood Boulevard, Los santos                     | Alhambra Drive, Sandy Shores                       |
+| LSPD                                                   | BCSO                                                   |
+| ------------------------------------------------------ | ------------------------------------------------------ |
+| ![Batiment LSPD](https://i.imgur.com/Sy1lh1B.jpeg)     | ![Batiment BCSO](https://i.imgur.com/Tfcsbid.jpeg)     |
+| Insigne LSPD                                           | Insigne BCSO                                           |
+| ![Insigne LSPD](https://i.imgur.com/Do5DzJe.png)       | ![Insigne BCSO](https://i.imgur.com/Tfcsbid.jpeg)      |
+| Localisation LSPD                                      | Localisation BCSO                                      |
+| ![Localisation LSPD](https://i.imgur.com/Sy1lh1B.jpeg) | ![Localisation BCSO](https://i.imgur.com/Tfcsbid.jpeg) |
+| Vinewood Boulevard, Los santos                         | Alhambra Drive, Sandy Shores                           |
 
 </div>
 
