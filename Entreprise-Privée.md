@@ -85,15 +85,15 @@ _Une fois la citerne remplie, l’action se termine et direction la raffinerie._
 
 ![Raffinerie](https://i.imgur.com/uloPUSr.jpeg)
 
-- Les zones pour transformé sont les 3 citernes numérotées 1, 2 et 3. <br>
+- Les zones pour transformer sont les 3 citernes numérotées 1, 2 et 3. <br>
 - Une fois connecté, le joueur doit attendre 4 minutes pour que la citerne se remplisse de **Pétrole conditionné** et de **Résidus de pétrole lourd conditionnés** à la place du **Pétrole Brut**.<br>
 
 _Une fois la citerne remplie, l’action se termine et direction les bureaux de l'entreprise._ <br>
 
 ### Transformation (Distribution)
 
-- Les joueurs doivent à la main sortir le **Pétrole conditionné** et le **Résidus de pétrole lourd conditionnés** du camion pour les stocké ou transformer.
-- La transformation s'effectu auprès d'une machine et lance une animation de 1 à 2 minutes. <br><br>
+- Les joueurs doivent à la main sortir le **Pétrole conditionné** et le **Résidu de pétrole lourd conditionnés** du camion pour les stocker ou transformer.
+- La transformation s'effectue auprès d'une machine et lance une animation de 1 à 2 minutes. <br><br>
 
 **Pétrole conditionné** est transformé en : **Carburant conditionné**. <br>
 
@@ -110,10 +110,10 @@ _Une fois la citerne remplie, l’action se termine et direction les bureaux de 
 
 - Échange _3x Carburant conditionné_ pour _1x Kérosène Conditionné_ lors de la confection. <br><br>
 
-**Kérozène Conditionné** peu être transformé en **Bidon de Kérosène**.
+**Kérosène Conditionné** peu être transformé en **Bidon de Kérosène**.
 
 - Cet objet permet de remplir les hélicoptères à la main, mais ne permet pas de remplir les stations. <br>
-- Échange _3x Kérozène conditionné_ pour _1x Bidon de Kérosène_ lors de la confection. <br><br>
+- Échange _3x Kérosène conditionné_ pour _1x Bidon de Kérosène_ lors de la confection. <br><br>
 
 **Résidus de pétrole lourd conditionnés** <br>
 
