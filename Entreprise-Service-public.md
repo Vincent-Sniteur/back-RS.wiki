@@ -130,7 +130,54 @@
 | Pistolet MK II | Arme de service du LSPD | weapon_pistol_mk2 | ![Pistolet MK II](https://i.imgur.com/3KW47HX.png) |
 | 9x19 AP        | Munition pour Pistolet  | ammo_01           | ![9x19 AP](https://i.imgur.com/yOnWIWa.png)        |
 
+</div> <br> <br>
+
+## Services
+
+### Prise de service
+
+- Pour prendre service, il faut se rendre au poste de police ou de sheriff, et effectuer un bTarget avec le 3èmes oeil sur le boitier. <br>
+- Une fois la prise de service effectuée, les outils du poste sont accessibles (stockages, pompes, garages, vestiaires, armurerie, menu F3). <br>
+<div dir="ltr" style="margin-left:0pt;" align="center">
+
+| LSPD                                                       | BCSO                                                       |
+| ---------------------------------------------------------- | ---------------------------------------------------------- |
+| ![Prise de service LSPD](https://i.imgur.com/2G5FJJu.jpeg) | ![Prise de service BCSO](https://i.imgur.com/Z4I6jSE.jpeg) |
+
+</div> <br> <br>
+
+### Vestiaire
+
+- Pour se changer il faut effectuer un bTarget avec le 3èmes oeil sur le casier. <br>
+<div dir="ltr" style="margin-left:0pt;" align="center">
+
+| LSPD                                                | BCSO                                                |
+| --------------------------------------------------- | --------------------------------------------------- |
+| ![Vestiaire LSPD](https://i.imgur.com/2G5FJJu.jpeg) | ![Vestiaire BCSO](https://i.imgur.com/Z4I6jSE.jpeg) |
+
 </div>
+
+**Deux choix possibles :** <br>
+
+- Changer de tenue : tenue civile, tenue de service, tenue de pilote. <br>
+- Check du stockage des tenues (quantités) : Cela affiche un message avec le nombre de tenues restantes dans le stockage. <br> <br>
+
+### Armurerie
+
+- Pour accéder à l'armurerie il faut effectuer un bTarget avec le 3èmes oeil sur le PNJ. <br>
+
+<div dir="ltr" style="margin-left:0pt;" align="center">
+
+| LSPD                                                | BCSO                                                |
+| --------------------------------------------------- | --------------------------------------------------- |
+| ![Armurerie LSPD](https://i.imgur.com/2G5FJJu.jpeg) | ![Armurerie BCSO](https://i.imgur.com/Z4I6jSE.jpeg) |
+
+</div>
+
+- Tous les items de type armes peuvent y être stockés.
+- Également, le gunsmith est accessible via l’armurerie.
+- La limite de stockage est fixée par les Admin.
+
 </b>
 
 <!--END FDO -->
