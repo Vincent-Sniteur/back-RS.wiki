@@ -236,9 +236,9 @@ La station est désormais remplie, rendez-vous à la suivante !
 
 <div dir="ltr" style="margin-left:0pt;" align="center">
 
-| Logo | Bâtiment                                            | Localisation                                            |
-| ---- | --------------------------------------------------- | ------------------------------------------------------- |
-|      | ![Batiment CarlJr](https://i.imgur.com/S5DY5c5.png) | ![Localisation CarlJR](https://i.imgur.com/NXunHEm.png) |
+| Logo                                            | Bâtiment                                            | Localisation                                            |
+| ----------------------------------------------- | --------------------------------------------------- | ------------------------------------------------------- |
+| ![Logo CarlJR](https://i.imgur.com/n2alQ4a.png) | ![Batiment CarlJr](https://i.imgur.com/S5DY5c5.png) | ![Localisation CarlJR](https://i.imgur.com/NXunHEm.png) |
 
 </div>
 
@@ -297,9 +297,9 @@ La station est désormais remplie, rendez-vous à la suivante !
 
 <div dir="ltr" style="margin-left:0pt;" align="center">
 
-| Logo | Bâtiment                                        | Localisation                                        |
-| ---- | ----------------------------------------------- | --------------------------------------------------- |
-|      | ![Batiment CM](https://i.imgur.com/dFTzlH4.png) | ![Localisation CM](https://i.imgur.com/V49BPnJ.png) |
+| Logo                                        | Bâtiment                                        | Localisation                                        |
+| ------------------------------------------- | ----------------------------------------------- | --------------------------------------------------- |
+| ![Logo CM](https://i.imgur.com/XLi0FRv.png) | ![Batiment CM](https://i.imgur.com/dFTzlH4.png) | ![Localisation CM](https://i.imgur.com/V49BPnJ.png) |
 
 </div>
 
@@ -335,9 +335,9 @@ La station est désormais remplie, rendez-vous à la suivante !
 
 <div dir="ltr" style="margin-left:0pt;" align="center">
 
-| Logo | Bâtiment                                        | Localisation                                        |
-| ---- | ----------------------------------------------- | --------------------------------------------------- |
-|      | ![Batiment TN](https://i.imgur.com/dFTzlH4.png) | ![Localisation TN](https://i.imgur.com/V49BPnJ.png) |
+| Logo         | Bâtiment         | Localisation         |
+| ------------ | ---------------- | -------------------- |
+| ![Logo TN]() | ![Batiment TN]() | ![Localisation TN]() |
 
 </div>
 
@@ -373,9 +373,9 @@ La station est désormais remplie, rendez-vous à la suivante !
 
 <div dir="ltr" style="margin-left:0pt;" align="center">
 
-| Logo | Bâtiment                                         | Localisation                                         |
-| ---- | ------------------------------------------------ | ---------------------------------------------------- |
-|      | ![Batiment FFS](https://i.imgur.com/dFTzlH4.png) | ![Localisation FFS](https://i.imgur.com/V49BPnJ.png) |
+| Logo                                         | Bâtiment          | Localisation          |
+| -------------------------------------------- | ----------------- | --------------------- |
+| ![Logo FFS](https://i.imgur.com/7pAQBIq.png) | ![Batiment FFS]() | ![Localisation FFS]() |
 
 </div>
 
@@ -411,9 +411,9 @@ La station est désormais remplie, rendez-vous à la suivante !
 
 <div dir="ltr" style="margin-left:0pt;" align="center">
 
-| Logo | Bâtiment                                        | Localisation                                        |
-| ---- | ----------------------------------------------- | --------------------------------------------------- |
-|      | ![Batiment BB](https://i.imgur.com/dFTzlH4.png) | ![Localisation BB](https://i.imgur.com/V49BPnJ.png) |
+| Logo                                        | Bâtiment         | Localisation         |
+| ------------------------------------------- | ---------------- | -------------------- |
+| ![Logo BB](https://i.imgur.com/XjVOZjS.png) | ![Batiment BB]() | ![Localisation BB]() |
 
 </div>
 
