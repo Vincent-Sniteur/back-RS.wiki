@@ -9,9 +9,9 @@
 
 <div dir="ltr" align="center">
 
-| Service Publique                                          | Entreprise Privé                                          |
-| --------------------------------------------------------- | --------------------------------------------------------- |
-| [![Service Publique](https://i.imgur.com/vHwXet4.png)](#) | [![Entreprise Privé](https://i.imgur.com/4oTkQwG.png)](#) |
+| Entreprise Publique                                       | Entreprise Privée                                          |
+| --------------------------------------------------------- | ---------------------------------------------------------- |
+| [![Service Publique](https://i.imgur.com/6fRwiKQ.png)](#) | [![Entreprise Privée](https://i.imgur.com/gFvyKYH.png)](#) |
 
 </div>
 </b>
