@@ -52,6 +52,7 @@
 - Les effectifs sont limités à 20 maximum par service. <br>
 - **Les deux services sont sous la responsabilité du Federal Bureau of Investigation (FBI).** <br> <br>
 
+<div dir="ltr" style="margin-left:0pt;" align="center">
 **Liste des grades, du plus gradé au moins gradé :** <br>
 
 | LSPD            | BCSO           |
@@ -65,6 +66,7 @@
 | Officier        | Junior         |
 | Cadet           |                |
 
+</div>
 <br> <br>
 
 ## Matériels de service
@@ -222,6 +224,8 @@
 - Les effectifs sont limités à 25 maximum par service. <br>
 - **Le service est sous la responsabilité du Federal Bureau of Investigation (FBI).** <br> <br>
 
+<div dir="ltr" style="margin-left:0pt;" align="center">
+
 **Liste des grades, du plus gradé au moins gradé :** <br>
 
 | Grades      |
@@ -234,6 +238,7 @@
 | Résident    |
 | Interne     |
 
+</div>
 <br> <br>
 
 ## Matériels de service
