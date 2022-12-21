@@ -113,7 +113,7 @@ _Une fois la citerne remplie, l’action se termine et direction les bureaux de 
 
 **Kérosène Conditionné** : Cet objet permet de remplir les stations pour hélicoptère de l’île. <br>
 
-- Échange _3x Carburant conditionné_ pour _1x Kérosène Conditionné_ lors de la confection. <br><br>
+- Échange _4x Carburant conditionné_ pour _1x Kérosène Conditionné_ lors de la confection. <br><br>
 
 **Kérosène Conditionné** peu être transformé en **Bidon de Kérosène**.
 
@@ -288,7 +288,7 @@ La station est désormais remplie, rendez-vous à la suivante !
 - Taxi utilisé pour les déplacements et le transport de joueurs. <br>
 - L'horodateur peu seulement être activé dans ce véhicule. <br>
 
-![Hélico CarlJR](https://i.imgur.com/E78IB7W.png) <br>
+![Hélico CarlJR](https://i.imgur.com/s5dxTWi.jpeg) <br>
 **Hélicoptère CarlJR** <br>
 
 **Code du véhicule :** supervolito1 <br>
@@ -381,9 +381,9 @@ La station est désormais remplie, rendez-vous à la suivante !
 
 <div dir="ltr" style="margin-left:0pt;" align="center">
 
-| Logo                                         | Bâtiment          | Localisation                                         |
-| -------------------------------------------- | ----------------- | ---------------------------------------------------- |
-| ![Logo FFS](https://i.imgur.com/7pAQBIq.png) | ![Batiment FFS]() | ![Localisation FFS](https://i.imgur.com/5nbgUT8.png) |
+| Logo                                         | Bâtiment                                          | Localisation                                         |
+| -------------------------------------------- | ------------------------------------------------- | ---------------------------------------------------- |
+| ![Logo FFS](https://i.imgur.com/7pAQBIq.png) | ![Batiment FFS](https://i.imgur.com/F6glELD.jpeg) | ![Localisation FFS](https://i.imgur.com/5nbgUT8.png) |
 
 </div>
 
@@ -531,10 +531,7 @@ YA RIEN ATM
 
 - Il est impossible de sortir un objet de la brûleuse une fois qu’il a été déposé à l’intérieur. <br> <br>
 
-<!-- Image bruleuse -->
-
-"image bruleuse a mettre ici"
-![Bruleuse](https://i.imgur.com/9Z7Z2Zg.jpeg) <br> <br>
+![Bruleuse](https://i.imgur.com/VMuCgyr.jpeg) <br> <br>
 
 ### Poubelle
 
@@ -584,7 +581,7 @@ YA RIEN ATM
 
 ## Véhicules
 
-![Photo Camion](x) <br>
+![Photo Camion](https://i.imgur.com/a1Mdnru.jpeg) <br>
 **Camion Poubelle** <br>
 
 **Code du véhicule :** trash <br>
