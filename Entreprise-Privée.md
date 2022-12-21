@@ -20,6 +20,9 @@
 </div>
 </b>
 
+- Chaque entreprise possède des infrastructures et véhicule propre. <br>
+- Elles possèdent tout un frigo, un coffre d'entreprise et Patronal, un shop de patron, une zone de prise et fin de service, un répondeur, des vestiaires etc. <br>
+
 <!-- End Show All -->
 <!--START MTP-->
 
@@ -41,6 +44,7 @@
 - La MTP est le service pétrolier de Los Santos.<br>
 - Leur principale activité est le raffinage de pétrole pour la création d’essence et le ravitaillement des stations public et privé de chaque entreprise. <br>
 - La MTP est une entreprise privée et génère des revenus grâce au remplissage des stations de l'île ainsi que l'exportation. <br>
+- L'entreprise gère également le prix de l'essence sur l'île de chaque station publique, essence & kérosène. <br>
 
 ## Le Travail
 
@@ -200,6 +204,8 @@ La station est désormais remplie, rendez-vous à la suivante !
 
 - 27 Stations publiques pour Carburant. <br> <br>
 
+- Le Patron de l’entreprise peut gérer le prix du Carburant et du Kérosène de ses stations. <br>
+
 ### Station Privée
 
 ![Station Privée](https://i.imgur.com/KiwEb1b.png) <br>
@@ -224,7 +230,8 @@ La station est désormais remplie, rendez-vous à la suivante !
 
 - Camion utilisé pour les déplacements et le transport de la citerne. <br> <br>
 
-</b>
+</>
+
 <!--END MTP-->
 
 <!--START CARLJR-->
@@ -278,10 +285,10 @@ La station est désormais remplie, rendez-vous à la suivante !
 **Code du véhicule :** dynasty2 <br>
 
 - Taxi utilisé pour les déplacements et le transport de joueurs. <br>
-- L'horodateur peu seulement être activé dans se véhicule. <br>
+- L'horodateur peu seulement être activé dans ce véhicule. <br>
 
 ![Hélico CarlJR](https://i.imgur.com/E78IB7W.png) <br>
-**Hélicptère CarlJR** <br>
+**Hélicoptère CarlJR** <br>
 
 **Code du véhicule :** ?? <br>
 
