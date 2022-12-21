@@ -388,23 +388,111 @@ La station est désormais remplie, rendez-vous à la suivante !
 
 ## Description de l’entreprise
 
-- xxxx <br>
-- xxx <br> <br>
+- FFS est l’entreprise de confection de vêtement et chaussure de Los Santos. <br>
+- Leur activité principale est la transformation de matière première en fibre, qui servent ensuite à la production de vêtements afin de ravitailler les différentes boutiques et entreprises de l'île.
+- Ces matières peuvent être obtenues via un farm, via d’autres entreprises (PAWL et MTP) ou via les joueurs (produit issue de la chasse). <br>
+- FFS est une entreprise privée et génère des revenus grâce à l’approvisionnement des boutiques de vêtement et chaussure de Los Santos. <br> <br>
 
 ## Le Travail
 
-![Menu F3](https://i.imgur.com/2S95UWw.png) <br>
+![Menu F3](https://i.imgur.com/Mx3tgg1.png) <br>
 
-- Menu F3 du métier <br>
+- Le véhicule utilisé par l’entreprise est un Rumpo
+- La zone de récolte des balles de cotons (matière première principale via farm) est disponible dans le Menu ouvrable avec la touche F3
+
+### Récolte
+
+| Bâtiment                                    | Localisation                                     |
+| ------------------------------------------- | ------------------------------------------------ |
+| ![Récolte](https://i.imgur.com/wwDv3WU.png) | ![Zone Récolte](https://i.imgur.com/CDJIvSo.png) |
+
+Récolte des balles de coton : <br>
+
+- Une fois arrivé à l'entrepôt, le joueur doit se positionner au niveau de la porte et une action sera disponible via le 3ème Oeil (alt) **NON DE L’INTERACTION**
+- Le joueur peut charger son véhicule de travail et récolter autant de balles de coton dans la limite de poids de son inventaire/coffre.
+- Une fois le véhicule rempli, le joueur se dirige à nouveau vers l’entreprise.
+
+### Transformation
+
+- Dans la salle principale de l’entreprise, le joueur peut trouver les tables de transformation. Via le 3ème oeil, le joueur peut transformer toutes les matières premières en matières utilisable pour le confections des différents vetement/chaussures
+- TODO: Ajouter une image de la salle de transformation <br> <br>
+
+- Toutes les recettes sont accessible via le Menu ouvrable F3
+
+- TODO: Ajouter une image du menu F3 <br> <br>
+  Balles de coton => Fibre Naturelle <br>
+  Planche de Bois => Fibre Artificielle<br>
+  Pétrole conditionné => Fibre Synthétique<br>
+  Sève => Latex<br>
+  Peau Animal => Cuir <br> <br>
+- TODO: Décrire l’interaction et le temps de transformation <br> <br>
+
+- Ces matières première sont ensuite utiliser par le joueur à différent postes pour créer les vêtements et chaussures via des actions du 3ème oeil (alt) <br> <br>
+
+#### Poste de fabrication de chaussures
+
+- Latex + Cuir => Chaussure ou Chaussure de luxe <br>
+
+- TODO: Image du poste de fabrication <br> <br>
+
+#### Poste de fabrication de vêtements classique
+
+Fibre Naturelle => Haut/Pantalon/Sous-vêtement <br>
+Fibre Artificielle =>Pantalon <br>
+Fibre Synthétique => Haut <br>
+Haut + Pantalon => Tenue de travail <br>
+TODO: Image du poste de fabrication <br> <br>
+
+#### Poste de fabrication de vêtement luxueux
+
+Fibre Naturelle => Haut/Pantalon/Sous-vêtement de luxe <br>
+Fibre Artificielle => Pantalon de luxe <br>
+Fibre Synthétique => Haut de luxe <br>
+
+TODO: Image du poste de fabrication <br><br>
+
+#### Tenue de travail
+
+- Les tenues de travail sont destiné aux entreprises privé et publique. <br>
+- Elle permettent de remplir les vestiaires des entreprises et de fournir les employés en tenue de travail. <br>
+
+### Distribution
+
+- Les vêtements/chaussures classiques doivent être livrés dans les Binco et SubUrban. <br>
+- Les vêtements/chaussures de luxe doivent être livrés dans les MAGASIN DE LUXE. <br>
+- L’entreprise gagne de l’argent lors de la livraison de vêtement en magasin. <br>
+- L’entreprise ne gagne pas d’argent lors de l’ajout de tenue de travail dans les vestiaires. <br> <br>
+
+#### Interaction
+
+- Via le 3ème oeil (alt), pour lancer le remplissage et une longue animation au niveau du PNJ de la boutique. <br>
+- A la fin de l’action, l’ensemble des vêtements de l’inventaire du joueur sont retirés. <br> <br>
+
+Ces derniers sont distribués aléatoirement par tranche de 10 afin d’augmenter les stocks des boutiques: <br>
+
+- Chaque vêtement à son propre stock, qui est différent dans chaque boutique <br>
+- Une livraison dans un Binco ou SubUrban va stocker des vêtements dans un Binco ou SubUrban aléatoirement. <br>
+- Le type (haut/pantalon/chaussure/sous-vêtement) du vêtement est le même que celui du vêtement livré, mais le vêtement stocké est aléatoire. <br>
+
+#### Stock
+
+TODO: Décrire l’interaction et le temps
+
+- A chaque reboot, les stocks des magasins sont réduit afin de donner une impression de consommation de l'île. <br>
+- Les stocks sont aussi réduit à chaque achats de vêtements dans les magasins par les joueurs. <br>
+
+### Les Objets
+
+YA RIEN ATM
 
 ## Véhicules
 
-![x x](x) <br>
-**xxxxx** <br>
+![Photo Rumpo FFS](x) <br>
+**Rumpo** <br>
 
-**Code du véhicule :** x <br>
+**Code du véhicule :** rumpo4 <br>
 
-- xxxxxxxxxxxxxxxxxxxxxxx. <br> <br>
+- Le Rumpo est le véhicule de service pour les livraions de l'entreprise. <br> <br>
 
 </b>
 <!--END FFS -->
