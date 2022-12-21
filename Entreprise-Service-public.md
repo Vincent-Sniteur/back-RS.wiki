@@ -383,6 +383,8 @@
 
 - **Pour collecter des sacs, il suffit de B-Target le vendeur du commerce en question et choisir “Collecter”.**
 
+<div dir="ltr" style="margin-left:0pt;" align="center">
+
 | Commerce       | Type de sac | Durée avant récolte |
 | -------------- | ----------- | ------------------- |
 | Binco          | Petit       | 10 min              |
@@ -394,12 +396,44 @@
 | Supérette Sud  | Moyen       | 20 min              |
 | Ponsonbys      | Grand       | 30 min              |
 
+</div>
+
 <br> <br>
 
 - Il est aussi possible de collecter des sacs de bijoux à la bijouterie. <br>
 - Ceux-là sont récoltable une fois par reboot de serveur. <br>
 
 - Pour chaque récolte, le joueur reçoit 5 sacs du type associé au magasin, à raison de 3 secondes par sac. <br> <br>
+
+### Remplissage
+
+- Une fois les sacs collectés, il faut les déposer dans les banques. <br>
+- Pour cela, il faut B-Target le guichetier de la banque (ou bien l’ATM le cas échéant) et choisir “Remplir” avec au moins un sac d’argent sur lui (sachant qu’il existe 3 options, une pour chaque type de sacs, mais qu’elles ne seront proposés au joueur que s’il possède les sacs en question). <br>
+
+<div dir="ltr" style="margin-left:0pt;" align="center">
+
+| Type de sac | Montant par sac |
+| ----------- | --------------- |
+| Petit       | \$3.000         |
+| Moyen       | \$5.000         |
+| Grand       | \$8.000         |
+
+</div>
+
+<br> <br>
+
+### Revendre les sacs
+
+- Ces sacs peuvent aussi être revendus (uniquement pour faire gagner de l’argent à l’entreprise) à différents endroits :
+
+<div dir="ltr" style="margin-left:0pt;" align="center">
+
+| Type de sac | Zone de vente          | Batiment                                                  |
+| ----------- | ---------------------- | --------------------------------------------------------- |
+| Petit       | ![petit zone vente]()  | ![Petit sac batiment](https://i.imgur.com/JOMFJwM.jpeg)   |
+| Moyen       | ![moyen zone vente]()  | ![Moyen sac batiement](https://i.imgur.com/5rRhixY.jpeg)  |
+| Grand       | ![grand zone vente]()  | ![Grand sac batiement](https://i.imgur.com/tB7ACNx.jpeg)  |
+| Bijoux      | ![bijoux zone vente]() | ![Bijoux sac batiement](https://i.imgur.com/R5r6BNR.jpeg) |
 
 ## Matériels de service
 
