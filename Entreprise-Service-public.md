@@ -210,7 +210,7 @@
 
 </div>
 
-## Description des services publics
+## Description du service
 
 - x
 - x
@@ -346,7 +346,7 @@
 
 </div>
 
-## Description des services publics
+## Description du service
 
 - La mission première de STONK est d’assurer la sécurité pour les transferts d’argents d’entreprises et de particuliers. <br>
 - Leur deuxième mission est de maintenir les établissements bancaires remplis pour que les habitants puissent retirer à leur guise. <br>
