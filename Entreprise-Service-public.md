@@ -424,16 +424,59 @@
 
 ### Revendre les sacs
 
+- Pour revendre des sacs, il suffit de B-Target la porte de la zone encadrée en rouge sur les images avec le bon type de sac sur soi, et de choisir “Revendre”. <br>
+- Il est possible d’afficher sur la carte les différents endroits en utilisant le menu F3. <br> <br>
+
 - Ces sacs peuvent aussi être revendus (uniquement pour faire gagner de l’argent à l’entreprise) à différents endroits :
 
 <div dir="ltr" style="margin-left:0pt;" align="center">
 
-| Type de sac | Zone de vente          | Batiment                                                  |
-| ----------- | ---------------------- | --------------------------------------------------------- |
-| Petit       | ![petit zone vente]()  | ![Petit sac batiment](https://i.imgur.com/JOMFJwM.jpeg)   |
-| Moyen       | ![moyen zone vente]()  | ![Moyen sac batiement](https://i.imgur.com/5rRhixY.jpeg)  |
-| Grand       | ![grand zone vente]()  | ![Grand sac batiement](https://i.imgur.com/tB7ACNx.jpeg)  |
-| Bijoux      | ![bijoux zone vente]() | ![Bijoux sac batiement](https://i.imgur.com/R5r6BNR.jpeg) |
+| Type de sac | Zone de vente                                          | Batiment                                                  |
+| ----------- | ------------------------------------------------------ | --------------------------------------------------------- |
+| Petit       | ![petit zone vente](https://i.imgur.com/ainKiUl.jpeg)  | ![Petit sac batiment](https://i.imgur.com/JOMFJwM.jpeg)   |
+| Moyen       | ![moyen zone vente](https://i.imgur.com/zAelg7K.jpeg)  | ![Moyen sac batiement](https://i.imgur.com/5rRhixY.jpeg)  |
+| Grand       | ![grand zone vente](https://i.imgur.com/xDgVfVa.jpeg)  | ![Grand sac batiement](https://i.imgur.com/tB7ACNx.jpeg)  |
+| Bijoux      | ![bijoux zone vente](https://i.imgur.com/nzCE2l1.jpeg) | ![Bijoux sac batiement](https://i.imgur.com/R5r6BNR.jpeg) |
+
+![Menu Affichage F3](https://i.imgur.com/gwXPJSb.jpeg)
+
+</div>
+
+<br> <br>
+
+### Livraison de conteneurs sécurisés
+
+- L’autre activité disponible aux agents de Stonk est la livraison de conteneur sécurisé. <br>
+- Pour cela, il doit se rendre à la secure Unit pour récupérer le conteneur. <br>
+
+<div dir="ltr" style="margin-left:0pt;" align="center">
+
+| Secure Unit Batiment                                      | Secure Unit Zone                                      |
+| --------------------------------------------------------- | ----------------------------------------------------- |
+| ![Secure Unit Batiment](https://i.imgur.com/ljscT3I.jpeg) | ![Secure Unit Zone](https://i.imgur.com/MSpyRee.jpeg) |
+
+</div>
+- Pour cela, il suffit de B-Target le PNJ (ici encerclé en rouge) pour récupérer le conteneur sécurisé. <br>
+- Une fois récupéré, il faut choisir d’ “Utiliser” le conteneur depuis l’inventaire afin d’afficher le point GPS d’un des trois lieux de livraison possible sur la carte (à savoir que le conteneur pèse lourd et est représenté par le joueur portant une malette). <br>
+- Une fois sur place, il suffit de B-Target le conteneur pour le déposer. <br> <br>
+
+<div dir="ltr" style="margin-left:0pt;" align="center">
+
+| Lieux de livraison | Batiment                                                   |
+| ------------------ | ---------------------------------------------------------- |
+| Fort Zancudo       | ![Fort Zancudo Batiment](https://i.imgur.com/K9scpLD.jpeg) |
+| Humans Labs        | ![Humans Labs Batiment](https://i.imgur.com/duzxKDY.jpeg)  |
+| Pénitencier        | ![Pénitencier  Batiment](https://i.imgur.com/fFYDX3a.jpeg) |
+
+</div>
+<br> <br>
+<br> <br>
+<br> <br>
+<br> <br>
+<br> <br>
+<br> <br>
+<br> <br>
+<br> <br>
 
 ## Matériels de service
 
