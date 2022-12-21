@@ -50,7 +50,7 @@
 
 - Les grades sont fixés par les Admin, ainsi que les salaires correspondants. <br>
 - Les effectifs sont limités à 20 maximum par service. <br>
-- **Les deux services sont sous la responsabilité du Federal Bureau of Investigation (FBI).** <br>
+- **Les deux services sont sous la responsabilité du Federal Bureau of Investigation (FBI).** <br> <br>
 
 **Liste des grades, du plus gradé au moins gradé :** <br>
 
@@ -220,6 +220,7 @@
 
 - Les grades sont fixés par les Admin, ainsi que les salaires correspondants. <br>
 - Les effectifs sont limités à 25 maximum par service. <br>
+- **Le service est sous la responsabilité du Federal Bureau of Investigation (FBI).** <br> <br>
 
 **Liste des grades, du plus gradé au moins gradé :** <br>
 
@@ -339,37 +340,66 @@
 
 <div dir="ltr" style="margin-left:0pt;" align="center">
 
-| Logo                                           | Bâtiment     | Localisation                                    |
-| ---------------------------------------------- | ------------ | ----------------------------------------------- |
-| ![Logo Stonk](https://i.imgur.com/Y8IY4QP.png) | construction | ![Local Stonk](https://i.imgur.com/e8oiDF5.png) |
+| Logo                                           | Bâtiment                                            | Localisation                                    |
+| ---------------------------------------------- | --------------------------------------------------- | ----------------------------------------------- |
+| ![Logo Stonk](https://i.imgur.com/Y8IY4QP.png) | ![Batiment Stonk](https://i.imgur.com/lwodG7q.jpeg) | ![Local Stonk](https://i.imgur.com/e8oiDF5.png) |
 
 </div>
 
 ## Description des services publics
 
-- x
-- x
-- x <br> <br>
+- La mission première de STONK est d’assurer la sécurité pour les transferts d’argents d’entreprises et de particuliers. <br>
+- Leur deuxième mission est de maintenir les établissements bancaires remplis pour que les habitants puissent retirer à leur guise. <br>
+- Leur dernière mission est d’assurer la sécurité des événements publics ainsi que la sécurité d’événements privés ou d’individus, si demandée. <br> <br>
 
 ## Structures hiérarchiques
 
 - Les grades sont fixés par les Admin, ainsi que les salaires correspondants. <br>
 - Les effectifs sont limités à 20 maximum par service. <br>
+- **Le service est sous la responsabilité du Federal Bureau of Investigation (FBI).** <br> <br>
 
 **Liste des grades, du plus gradé au moins gradé :** <br>
 
-| Grades |
-| ------ |
-| x      |
-| x      |
-| x      |
-| x      |
-| x      |
-| x      |
-| x      |
-| x      |
+| Grades        |
+| ------------- |
+| Patron        |
+| Directeur     |
+| Chef D'équipe |
+| Sénior        |
+| Confirmé      |
+| Junior        |
+| A l'essai     |
 
 <br> <br>
+
+## Le travail
+
+### Remplissage des banques
+
+- Le travail de base chez Stonk se caractérise en deux étapes La collecte et le remplissage. <br>
+- Il est aussi possible de revendre les sacs pour rapporter de l’argent si tous les établissement bancaires sont pleins Collecte. <br>
+- Lors d’une tournée, un agent peut passer dans tous les commerces disponibles pour récupérer des sacs d’argents (petit, moyen ou grand). <br>
+- Chaque commerce aura un type de sac spécifique et une durée avant que le joueur puisse de-nouveau récupérer auprès de celui-ci. <br> <br>
+
+- **Pour collecter des sacs, il suffit de B-Target le vendeur du commerce en question et choisir “Collecter”.**
+
+| Commerce       | Type de sac | Durée avant récolte |
+| -------------- | ----------- | ------------------- |
+| Binco          | Petit       | 10 min              |
+| Tatoueur       | Petit       | 10 min              |
+| Coiffeur       | Petit       | 10 min              |
+| Supérette Nord | Petit       | 10 min              |
+| SubUrban       | Moyen       | 20 min              |
+| Ammunation     | Moyen       | 20 min              |
+| Supérette Sud  | Moyen       | 20 min              |
+| Ponsonbys      | Grand       | 30 min              |
+
+<br> <br>
+
+- Il est aussi possible de collecter des sacs de bijoux à la bijouterie. <br>
+- Ceux-là sont récoltable une fois par reboot de serveur. <br>
+
+- Pour chaque récolte, le joueur reçoit 5 sacs du type associé au magasin, à raison de 3 secondes par sac. <br> <br>
 
 ## Matériels de service
 
