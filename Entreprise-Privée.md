@@ -21,7 +21,8 @@
 </b>
 
 - Chaque entreprise possède des infrastructures et véhicule propre. <br>
-- Elles possèdent tout un frigo, un coffre d'entreprise et Patronal, un shop de patron, une zone de prise et fin de service, un répondeur, des vestiaires etc. <br>
+- Elles possèdent toute un frigo, un coffre d'entreprise et Patronal, un shop de patron, une zone de prise et fin de service, un répondeur, des vestiaires etc. <br>
+- Chaque entreprise doit acheter des véhicules au concessionnaire d'entreprise pour pouvoir travailler. <br>
 
 <!-- End Show All -->
 <!--START MTP-->
