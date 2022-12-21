@@ -444,6 +444,7 @@ La station est désormais remplie, rendez-vous à la suivante !
 
 <!-- Image bruleuse -->
 
+"image bruleuse a mettre ici"
 ![Bruleuse](https://i.imgur.com/9Z7Z2Zg.jpeg) <br> <br>
 
 ### Poubelle
