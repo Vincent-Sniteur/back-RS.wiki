@@ -499,7 +499,6 @@
 
 - La liste des véhicules est fixée par les Admin ainsi que leurs performances et leurs prix. <br>
 - Chaque véhicule possède deux Fréquences Radio Longue Portée (FLP), réglables via le menu **“Véhicule”** accessible avec la touche **DEBUT** une fois assis au poste conducteur/passager du véhicule. <br>
-- Les 2 TON des sirènes s’activent via la touche directionnelle flèche vers le haut. <br>
 
 <div dir="ltr" style="margin-left:0pt;" align="center">
 
