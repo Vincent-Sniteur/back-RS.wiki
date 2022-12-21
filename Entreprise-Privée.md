@@ -21,7 +21,7 @@
 </b>
 
 - Chaque entreprise possède des infrastructures et véhicule propre. <br>
-- Elles possèdent toute un frigo, un coffre d'entreprise et Patronal, un shop de patron, une zone de prise et fin de service, un répondeur, des vestiaires etc. <br>
+- Elles possèdent tout un frigo, un coffre d'entreprise et Patronal, un shop de patron, une zone de prise et fin de service, un répondeur, des vestiaires, etc.. <br>
 - Chaque entreprise doit acheter des véhicules au concessionnaire d'entreprise pour pouvoir travailler. <br>
 
 <!-- End Show All -->
@@ -391,7 +391,7 @@ La station est désormais remplie, rendez-vous à la suivante !
 
 - FFS est l’entreprise de confection de vêtement et chaussure de Los Santos. <br>
 - Leur activité principale est la transformation de matière première en fibre, qui servent ensuite à la production de vêtements afin de ravitailler les différentes boutiques et entreprises de l'île.
-- Ces matières peuvent être obtenues via un farm, via d’autres entreprises (PAWL et MTP) ou via les joueurs (produit issue de la chasse). <br>
+- Ces matières peuvent être obtenues via un farm, via d’autres entreprises (PAWL et MTP) ou via les joueurs (produit issu de la chasse). <br>
 - FFS est une entreprise privée et génère des revenus grâce à l’approvisionnement des boutiques de vêtement et chaussure de Los Santos. <br> <br>
 
 ## Le Travail
@@ -415,10 +415,10 @@ Récolte des balles de coton : <br>
 
 ### Transformation
 
-- Dans la salle principale de l’entreprise, le joueur peut trouver les tables de transformation. Via le 3ème oeil, le joueur peut transformer toutes les matières premières en matières utilisable pour le confections des différents vetement/chaussures
+- Dans la salle principale de l’entreprise, le joueur peut trouver les tables de transformation. Via le 3ème oeil, le joueur peut transformer toutes les matières premières en matières utilisables pour la confections des différents vêtement/chaussures
 - TODO: Ajouter une image de la salle de transformation <br> <br>
 
-- Toutes les recettes sont accessible via le Menu ouvrable F3
+- Toutes les recettes sont accessibles via le Menu ouvrable F3
 
 - TODO: Ajouter une image du menu F3 <br> <br>
   Balles de coton => Fibre Naturelle <br>
@@ -428,7 +428,7 @@ Récolte des balles de coton : <br>
   Peau Animal => Cuir <br> <br>
 - TODO: Décrire l’interaction et le temps de transformation <br> <br>
 
-- Ces matières première sont ensuite utiliser par le joueur à différent postes pour créer les vêtements et chaussures via des actions du 3ème oeil (alt) <br> <br>
+- Ces matières premières sont ensuite utilisé par le joueur à différents postes pour créer les vêtements et chaussures via des actions du 3ème oeil (alt) <br> <br>
 
 #### Poste de fabrication de chaussures
 
@@ -454,8 +454,8 @@ TODO: Image du poste de fabrication <br><br>
 
 #### Tenue de travail
 
-- Les tenues de travail sont destiné aux entreprises privé et publique. <br>
-- Elle permettent de remplir les vestiaires des entreprises et de fournir les employés en tenue de travail. <br>
+- Les tenues de travail sont destinées aux entreprises privée et publique. <br>
+- Elles permettent de remplir les vestiaires des entreprises et de fournir les employés en tenue de travail. <br>
 
 ### Distribution
 
@@ -467,9 +467,9 @@ TODO: Image du poste de fabrication <br><br>
 #### Interaction
 
 - Via le 3ème oeil (alt), pour lancer le remplissage et une longue animation au niveau du PNJ de la boutique. <br>
-- A la fin de l’action, l’ensemble des vêtements de l’inventaire du joueur sont retirés. <br> <br>
+- À la fin de l’action, l’ensemble des vêtements de l’inventaire du joueur sont retirés. <br> <br>
 
-Ces derniers sont distribués aléatoirement par tranche de 10 afin d’augmenter les stocks des boutiques: <br>
+- Ces derniers sont distribués aléatoirement par tranche de 10 afin d’augmenter les stocks des boutiques. <br> <br>
 
 - Chaque vêtement à son propre stock, qui est différent dans chaque boutique <br>
 - Une livraison dans un Binco ou SubUrban va stocker des vêtements dans un Binco ou SubUrban aléatoirement. <br>
@@ -479,8 +479,8 @@ Ces derniers sont distribués aléatoirement par tranche de 10 afin d’augmente
 
 TODO: Décrire l’interaction et le temps
 
-- A chaque reboot, les stocks des magasins sont réduit afin de donner une impression de consommation de l'île. <br>
-- Les stocks sont aussi réduit à chaque achats de vêtements dans les magasins par les joueurs. <br>
+- À chaque reboot, les stocks des magasins sont réduits afin de donner une impression de consommation de l'île. <br>
+- Les stocks sont aussi réduits à chaque achat de vêtements dans les magasins par les joueurs. <br>
 
 ### Les Objets
 
