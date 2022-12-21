@@ -290,7 +290,7 @@ La station est désormais remplie, rendez-vous à la suivante !
 ![Hélico CarlJR](https://i.imgur.com/E78IB7W.png) <br>
 **Hélicoptère CarlJR** <br>
 
-**Code du véhicule :** ?? <br>
+**Code du véhicule :** supervolito1 <br>
 
 </b>
 <!--END CARLJR-->
@@ -418,20 +418,20 @@ La station est désormais remplie, rendez-vous à la suivante !
 
 <div dir="ltr" style="margin-left:0pt;" align="center">
 
-| Logo                                        | Bâtiment         | Localisation         |
-| ------------------------------------------- | ---------------- | -------------------- |
-| ![Logo BB](https://i.imgur.com/XjVOZjS.png) | ![Batiment BB]() | ![Localisation BB]() |
+| Logo                                        | Bâtiment                                        | Localisation                                        |
+| ------------------------------------------- | ----------------------------------------------- | --------------------------------------------------- |
+| ![Logo BB](https://i.imgur.com/XjVOZjS.png) | ![Batiment BB](https://i.imgur.com/fBmSWWI.png) | ![Localisation BB](https://i.imgur.com/Ra28oUi.png) |
 
 </div>
 
 ## Description de l’entreprise
 
-- xxxx <br>
-- xxx <br> <br>
+- BlueBird est le service de traitement des déchets de l’île. <br>
+- Cela inclut la nourriture périmée, les restes de chasse, les sous-produits ou la surproduction des autres entreprises, les saisies, et tout autre objet dont un joueur souhaite se débarrasser. <br> <br>
 
 ## Le Travail
 
-![Menu F3](https://i.imgur.com/2S95UWw.png) <br>
+![Menu F3](https://i.imgur.com/J7XWv2H.jpeg) <br>
 
 - Menu F3 du métier <br>
 
