@@ -11,7 +11,7 @@
 
 | Logo         | Bâtiment         | Localisation                                        |
 | ------------ | ---------------- | --------------------------------------------------- |
-| ![Logo TN]() | ![Batiment TN]() | ![Localisation TN](https://i.imgur.com/dTUBQ98.png) |
+| ![Logo TN]() | ![Batiment TN](https://i.imgur.com/a6Dnnht.jpeg) | ![Localisation TN](https://i.imgur.com/dTUBQ98.png) |
 
 </div>
 
