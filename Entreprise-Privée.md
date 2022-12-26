@@ -383,26 +383,25 @@ Récolte des balles de coton : <br>
 - Une action courte est disponible pour chaque type de matière première. <br>
 - Les actions ne sont disponibles que si les ingrédients nécessaires sont dans l'inventaire du joueur. <br> <br>
 
-* TODO: Ajouter une image de la salle de transformation <br>
-  ![Salle de transformation](https://i.imgur.com/Kji20bd.png) <br>
+![Salle de transformation](https://i.imgur.com/Kji20bd.png) <br>
 
-* Toutes les recettes sont accessibles via le Menu ouvrable F3
+- Toutes les recettes sont accessibles via le Menu ouvrable F3
 
-* TODO: Ajouter une image du menu F3 <br> <br>
+- TODO: Ajouter une image du menu F3 <br> <br>
   Balles de coton => Fibre Naturelle <br>
   Planche de Bois => Fibre Artificielle<br>
   Pétrole conditionné => Fibre Synthétique<br>
   Sève => Latex<br>
   Peau Animal => Cuir <br> <br>
-* TODO: Décrire l’interaction et le temps de transformation <br> <br>
 
-* Ces matières premières sont ensuite utilisé par le joueur à différents postes pour créer les vêtements et chaussures via des actions du 3ème oeil (alt) <br> <br>
+- Ces matières premières sont ensuite utilisé par le joueur à différents postes pour créer les vêtements et chaussures via des actions du 3ème oeil (alt) <br>
+- Une action différente est disponible pour chaque type de vêtement/chaussures, d’une durée moyenne. <br> <br>
 
 #### Poste de fabrication de chaussures
 
 - Latex + Cuir => Chaussure ou Chaussure de luxe <br>
 
-- TODO: Image du poste de fabrication <br> <br>
+![Poste de fabrication de chaussure](https://i.imgur.com/wxZYyuz.png) <br> <br>
 
 #### Poste de fabrication de vêtements classique
 
@@ -410,7 +409,7 @@ Fibre Naturelle => Haut/Pantalon/Sous-vêtement <br>
 Fibre Artificielle =>Pantalon <br>
 Fibre Synthétique => Haut <br>
 Haut + Pantalon => Tenue de travail <br>
-TODO: Image du poste de fabrication <br> <br>
+![Poste de fabrication de vêtement](https://i.imgur.com/Ybkzcq5.png) <br> <br>
 
 #### Poste de fabrication de vêtement luxueux
 
@@ -418,7 +417,7 @@ Fibre Naturelle => Haut/Pantalon/Sous-vêtement de luxe <br>
 Fibre Artificielle => Pantalon de luxe <br>
 Fibre Synthétique => Haut de luxe <br>
 
-TODO: Image du poste de fabrication <br><br>
+![Poste de fabrication de vêtement de luxe](https://i.imgur.com/JgfH58D.png) <br> <br>
 
 #### Tenue de travail
 
@@ -427,8 +426,9 @@ TODO: Image du poste de fabrication <br><br>
 
 ### Distribution
 
+- La distribution des vêtements/chaussures se fait via un bTarget (alt) sur le PNJ des différentes boutique. <br>
 - Les vêtements/chaussures classiques doivent être livrés dans les Binco et SubUrban. <br>
-- Les vêtements/chaussures de luxe doivent être livrés dans les MAGASIN DE LUXE. <br>
+- Les vêtements/chaussures de luxe doivent être livrés dans les Ponsonbys. <br>
 - L’entreprise gagne de l’argent lors de la livraison de vêtement en magasin. <br>
 - L’entreprise ne gagne pas d’argent lors de l’ajout de tenue de travail dans les vestiaires. <br> <br>
 
@@ -443,16 +443,47 @@ TODO: Image du poste de fabrication <br><br>
 - Une livraison dans un Binco ou SubUrban va stocker des vêtements dans un Binco ou SubUrban aléatoirement. <br>
 - Le type (haut/pantalon/chaussure/sous-vêtement) du vêtement est le même que celui du vêtement livré, mais le vêtement stocké est aléatoire. <br>
 
-#### Stock
+#### Entreprise
 
-TODO: Décrire l’interaction et le temps
+- Chaque entreprise (privé et publique) possède une ou plusieurs vestiaire. <br>
+- FFS dispose d’une action via le 3ème oeil sur les vestiaires permettant de déplacer les tenues de travail dans les vestiaires. <br>
+- Cette action ouvre un inventaire qui permet aux employés de FFS d’ajouter ou retirer des tenues de travail du vestiaires. <br>
+- Lorsqu’une personne se change, cela consomme une tenue de travail. <br>
+- Se changer avec la tenue civil ne consomme pas de tenue de travail. <br>
+- Lorsqu’il n’y a plus de tenue de travail, seulement la tenue civil peut être sélectionné. <br>
+- Une action via le 3ème oeil est disponible pour les employés des entreprises afin de savoir le nombre de tenue de travail restante dans le vestiaire. <br>
+
+![Vestiaire](https://i.imgur.com/LAG9VTH.png) <br>
+![Vestiaire intéraction](https://i.imgur.com/Q9Kygur.png) <br> <br>
+
+#### Stock
 
 - À chaque reboot, les stocks des magasins sont réduits afin de donner une impression de consommation de l'île. <br>
 - Les stocks sont aussi réduits à chaque achat de vêtements dans les magasins par les joueurs. <br>
 
 ### Les Objets
 
-YA RIEN ATM
+<div dir="ltr" style="margin-left:0pt;" align="center">
+
+| Nom                   | Type        | Description                                       |
+| :-------------------- | :---------- | :------------------------------------------------ |
+| Balle de Coton        | Ressource   | Permet de fabriquer des vêtements.                |
+| Fibre Naturelle       | Ressource   | Permet de fabriquer des vêtements.                |
+| Fibre Artificielle    | Ressource   | Permet de fabriquer des vêtements.                |
+| Fibre Synthétique     | Ressource   | Permet de fabriquer des vêtements.                |
+| Latex                 | Ressource   | Permet de fabriquer des vêtements.                |
+| Cuir                  | Ressource   | Permet de fabriquer des vêtements.                |
+| Haut de Vêtement      | Consommable | Permet de remplir des Magasins.                   |
+| Pantalon              | Consommable | Permet de remplir des Magasins.                   |
+| Chaussure             | Consommable | Permet de remplir des Magasins.                   |
+| Sous-Vêtement         | Consommable | Permet de remplir des Magasins.                   |
+| Haut de Luxe          | Consommable | Permet de remplir des Magasins.                   |
+| Pantalon de Luxe      | Consommable | Permet de remplir des Magasins.                   |
+| Chaussure de Luxe     | Consommable | Permet de remplir des Magasins.                   |
+| Sous-Vêtement de Luxe | Consommable | Permet de remplir des Magasins.                   |
+| Tenue de Travail      | Consommable | Permet de remplir les vestiaires des entreprises. |
+
+</div>
 
 ## Véhicules
 
