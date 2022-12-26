@@ -206,7 +206,6 @@ La station est désormais remplie, rendez-vous à la suivante !
 
 - Camion utilisé pour les déplacements et le transport de la citerne. <br> <br>
 
-</>
 
 <!--END MTP-->
 </body>
