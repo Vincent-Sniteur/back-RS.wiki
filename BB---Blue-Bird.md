@@ -25,7 +25,7 @@
 ![Menu F3](https://i.imgur.com/J7XWv2H.jpeg) <br>
 
 - Une fois en service, les joueurs peuvent afficher des poubelles sur la carte via le Menu F3. <br>
-- Chaque entreprise et chaque habitation a sa poubelle BlueBird. <br> <br>.
+- Chaque entreprise et chaque habitation a sa poubelle BlueBird. <br> <br>
 - Leur contenance est de 25 kg et se remplissent toutes les heures environ. <br>
 - La principale source de revenus de l’entreprise est la destruction des objets. <br>
 
