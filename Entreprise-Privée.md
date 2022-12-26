@@ -487,7 +487,7 @@ Fibre Synthétique => Haut de luxe <br>
 
 ## Véhicules
 
-![Photo Rumpo FFS](x) <br>
+![Photo Rumpo FFS](https://i.imgur.com/qMvutZw.png) <br>
 **Rumpo** <br>
 
 **Code du véhicule :** rumpo4 <br>
