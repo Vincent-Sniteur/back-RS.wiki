@@ -382,7 +382,7 @@
 ### Remplissage des banques
 
 - Le travail de base chez Stonk se caractérise en deux étapes La collecte et le remplissage. <br>
-- Il est aussi possible de revendre les sacs pour rapporter de l’argent si tous les établissement bancaires sont pleins Collecte. <br>
+- Il est aussi possible de revendre les sacs pour rapporter de l’argent si tous les établissement bancaires sont pleins. <br>
 - Lors d’une tournée, un agent peut passer dans tous les commerces disponibles pour récupérer des sacs d’argents (petit, moyen ou grand). <br>
 - Chaque commerce aura un type de sac spécifique et une durée avant que le joueur puisse de-nouveau récupérer auprès de celui-ci. <br> <br>
 
@@ -481,7 +481,7 @@
 
 ### Banque & ATM
 
-- Les banques sont les lieux où les sacs peuvent être déposés et remplisse des ATM qui leur sont lié. <br>
+- Les banques sont les lieux où les sacs peuvent être déposés et remplissent des ATM qui leur sont lié. <br>
 - Il y a actuellement 7 Fleeca Bank et 1 Pacific Standard Bank. <br>
 - Il existe 2 types de banques et 3 d’ATM : <br>
 
