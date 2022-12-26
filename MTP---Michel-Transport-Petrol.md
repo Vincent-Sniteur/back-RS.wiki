@@ -199,7 +199,7 @@ La station est désormais remplie, rendez-vous à la suivante !
 
 - Utilisé exclusivement pour des objets liés a l’entreprise MTP. <br> <br>
 
-![Camion](https://i.imgur.com/9Z7Z2Zg.png) <br>
+![Camion](https://i.imgur.com/e3Gy3lB.png) <br>
 **Phantom ( Citerne )** <br>
 
 **Code du véhicule :** phantom <br>
