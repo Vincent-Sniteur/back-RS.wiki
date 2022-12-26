@@ -373,26 +373,30 @@ La station est désormais remplie, rendez-vous à la suivante !
 
 Récolte des balles de coton : <br>
 
-- Une fois arrivé à l'entrepôt, le joueur doit se positionner au niveau de la porte et une action sera disponible via le 3ème Oeil (alt) **NON DE L’INTERACTION**
+- Une fois arrivé à l'entrepôt, le joueur doit se positionner au niveau de la porte et une action sera disponible via le 3ème Oeil (alt) **Action effectué en quelque seconde**
 - Le joueur peut charger son véhicule de travail et récolter autant de balles de coton dans la limite de poids de son inventaire/coffre.
 - Une fois le véhicule rempli, le joueur se dirige à nouveau vers l’entreprise.
 
 ### Transformation
 
 - Dans la salle principale de l’entreprise, le joueur peut trouver les tables de transformation. Via le 3ème oeil, le joueur peut transformer toutes les matières premières en matières utilisables pour la confections des différents vêtement/chaussures
-- TODO: Ajouter une image de la salle de transformation <br> <br>
+- Une action courte est disponible pour chaque type de matière première. <br>
+- Les actions ne sont disponibles que si les ingrédients nécessaires sont dans l'inventaire du joueur. <br> <br>
 
-- Toutes les recettes sont accessibles via le Menu ouvrable F3
+* TODO: Ajouter une image de la salle de transformation <br>
+  ![Salle de transformation](https://i.imgur.com/Kji20bd.png) <br>
 
-- TODO: Ajouter une image du menu F3 <br> <br>
+* Toutes les recettes sont accessibles via le Menu ouvrable F3
+
+* TODO: Ajouter une image du menu F3 <br> <br>
   Balles de coton => Fibre Naturelle <br>
   Planche de Bois => Fibre Artificielle<br>
   Pétrole conditionné => Fibre Synthétique<br>
   Sève => Latex<br>
   Peau Animal => Cuir <br> <br>
-- TODO: Décrire l’interaction et le temps de transformation <br> <br>
+* TODO: Décrire l’interaction et le temps de transformation <br> <br>
 
-- Ces matières premières sont ensuite utilisé par le joueur à différents postes pour créer les vêtements et chaussures via des actions du 3ème oeil (alt) <br> <br>
+* Ces matières premières sont ensuite utilisé par le joueur à différents postes pour créer les vêtements et chaussures via des actions du 3ème oeil (alt) <br> <br>
 
 #### Poste de fabrication de chaussures
 
