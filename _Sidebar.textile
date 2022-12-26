@@ -10,7 +10,13 @@
         </a>
         <ul class="dropdown-menu">
             <li>
-                <a class="sidebar-link" href="#">404</a>
+                <a class="sidebar-link" href="#">Forces De l’Ordre - LSPD & BCSO</a>
+            </li>
+            <li>
+                <a class="sidebar-link" href="#">Los Santos Medical Center</a>
+            </li>
+            <li>
+                <a class="sidebar-link" href="#">STONK Security</a>
             </li>
         </ul>
     </li>
