@@ -311,25 +311,7 @@ La station est désormais remplie, rendez-vous à la suivante !
 
 </div>
 
-## Description de l’entreprise
-
-- xxxx <br>
-- xxx <br> <br>
-
-## Le Travail
-
-![Menu F3](https://i.imgur.com/2S95UWw.png) <br>
-
-- Menu F3 du métier <br>
-
-## Véhicules
-
-![x x](x) <br>
-**xxxxx** <br>
-
-**Code du véhicule :** x <br>
-
-- xxxxxxxxxxxxxxxxxxxxxxx. <br> <br>
+## EN CONSTUCTION
 
 </b>
 <!--END CM -->
@@ -349,25 +331,7 @@ La station est désormais remplie, rendez-vous à la suivante !
 
 </div>
 
-## Description de l’entreprise
-
-- xxxx <br>
-- xxx <br> <br>
-
-## Le Travail
-
-![Menu F3](https://i.imgur.com/2S95UWw.png) <br>
-
-- Menu F3 du métier <br>
-
-## Véhicules
-
-![x x](x) <br>
-**xxxxx** <br>
-
-**Code du véhicule :** x <br>
-
-- xxxxxxxxxxxxxxxxxxxxxxx. <br> <br>
+## EN CONSTUCTION
 
 </br>
 <!--END TN -->
