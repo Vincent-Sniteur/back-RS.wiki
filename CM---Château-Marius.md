@@ -162,7 +162,81 @@ Zone de commande des plats (bTarget sur la porte) <br>
 ![Zone commande plats](https://i.imgur.com/uOABtCV.png) <br>
 Lieu de commande des caisses : Au croisement de Bay City Avenue et Red Desert Avenue. <br>
 
-</div> <br><br>
+A l’ouverture de la caisse, 4 types de plats sont mis directement dans l’inventaire de la personne qui ouvre la caisse. <br>
+5 Pot au feu végétarien <br>
+5 Assortiment d’onigiris <br>
+5 Festival de la viande <br>
+5 Légumes royal aux viandes <br>
+
+</div>
+<br> <br>
+
+## Export
+
+- Château Marius dispose d’un export. Il est possible d’exporter les produits liquides. <br>
+- L’export est limité à 1400 unités par jour. <br>
+
+<div dir="ltr" style="margin-left:0pt;" align="center">
+
+Zone de revente (bTarget sur le PNJ) <br>
+![Zone Revente](https://i.imgur.com/8FhfeSE.png) <br>
+![Map revente zone](https://i.imgur.com/CsyGFMY.png) <br>
+
+</div> <br> <br>
+
+## Les Objets
+
+- Liste des objets de l'entreprise. <br>
+<div dir="ltr" style="margin-left:0pt;" align="center">
+
+Objets bruts: <br>
+
+| Nom de L'objet       | Description                                                                | Code admin        |
+| -------------------- | -------------------------------------------------------------------------- | ----------------- |
+| Lait écrémé          | S’utilise pour faire du fromage (Chehdar, Gorgonzera et Poveridou)         | skimmed_milk      |
+| Lait demi-écrémé     | S’utilise pour faire du fromage (Moman-tum, P’ti Dashque et Tchat qui rit) | semi_skimmed_milk |
+| Lait entier          | S’utilise pour faire du fromage (Caprice du tchat, Cutmember et Zaroille)  | milk              |
+| Grappe de cardinal   | S’utilise pour faire du jus (Naples Guis) ou du vin (Mandatorien)          | grape1            |
+| Grappe de chasselas  | S’utilise pour faire du jus (Oasclick) ou du vin (Indyspensable)           | grape4            |
+| Grappe de muscat     | S’utlise pour faire du jus (JusKano) ou du vin (Cuve Saint Monnay)         | grape2            |
+| Grappe de centennial | S’utlise pour faire du jus (TropiCamak) ou du vin (LaMano Blanc)           | grape3            |
+| Abat                 | S’utilisent pour fabriquer des saucissons.                                 | abat              |
+| Langue               | S’utilisent pour fabriquer des saucissons.                                 | langue            |
+| Rognon               | S’utilisent pour fabriquer des saucissons.                                 | rognon            |
+| Tripe                | S’utilisent pour fabriquer des saucissons.                                 | tripe             |
+| Viande               | S’utilisent pour fabriquer des saucissons.                                 | viande            |
+| Caisse alimentaire   | Permet d’obtenir des plats.                                                | meal_box          |
+| Machette             | Achetable dans le magasin entreprise.(Pour dépecer des animaux)            | weapon_machete    |
+| Mousquet             | Achetable dans le magasin entreprise.(Fusil de chasse)                     | weapon_musket     |
+| Lead Bullet          | Achetable dans le magasin entreprise.(Munition du Fusil de chasse)         | ammo_09           |
+
+<br><br>
+Objets transformer : <br>
+
+| Nom de L'objet           | Description                       | Code admin         |
+| ------------------------ | --------------------------------- | ------------------ |
+| Pot au feu végétarien    | Provient de la Caisse alimentaire | vegan_meal         |
+| Assortiment d’onigiri    | Provient de la Caisse alimentaire | onigiri_assortment |
+| Festival de la viande    | Provient de la Caisse alimentaire | meat_festival      |
+| Légume royal aux viandes | Provient de la Caisse alimentaire | royal_vegetables   |
+| Cuve Saint Monnay        | 10 grappes de Muscat              | wine2              |
+| x                        | x                                 | x                  |
+| x                        | x                                 | x                  |
+| x                        | x                                 | x                  |
+| x                        | x                                 | x                  |
+| x                        | x                                 | x                  |
+| x                        | x                                 | x                  |
+| x                        | x                                 | x                  |
+| x                        | x                                 | x                  |
+| x                        | x                                 | x                  |
+| x                        | x                                 | x                  |
+| x                        | x                                 | x                  |
+| x                        | x                                 | x                  |
+| x                        | x                                 | x                  |
+| x                        | x                                 | x                  |
+| x                        | x                                 | x                  |
+| x                        | x                                 | x                  |
+
 </br>
 <!--END CM -->
 </body>
