@@ -251,6 +251,15 @@ Objets transformer : <br>
 
 ## Vehicules
 
+<div dir="ltr" style="margin-left:0pt;" align="center">
+
+| Nom du véhicule | Code   | Photo                                      |
+| --------------- | ------ | ------------------------------------------ |
+| Sadler          | sadler | ![Sadler](https://i.imgur.com/1Uk12sy.png) |
+| Mule            | mule6  | ![Mule](https://i.imgur.com/047yXLh.png)   |
+| Taco            | taco1  | ![Taco](https://i.imgur.com/wk8iaCm.png)   |
+
+</div> <br><br>
 <!--END CM -->
 </body>
 </html>
