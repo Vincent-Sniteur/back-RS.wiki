@@ -21,6 +21,32 @@
 - Château Marius est une entreprise privée qui génère des revenus grâce à la vente des produits qu’elle crée, mais également grâce à l’exportation. <br>
 - Ils partagent la vente de nourriture/boisson avec les supérettes. Cependant, la qualité des produits et leurs apports nutritifs sont plus importants dans les produits de CM. <br>
 
+## Infrastructure
+
+<div dir="ltr" style="margin-left:0pt;" align="center">
+
+Ordinateur servant à la prise de service.
+
+![Ordi service](https://i.imgur.com/Uw9KztA.png) <br>
+
+Frigo pour le stockage des différents Jus, Fromage, Lait etc.
+
+![Frigo](x) <br>
+
+Shop d'entreprise.
+
+![Shop d'entreprise](https://i.imgur.com/KzBuPEg.png) <br>
+
+Coffre d’argent, servant à stocker l’argent des factures et ventes.
+
+![Coffre argent](https://i.imgur.com/bOtteQC.png) <br>
+
+Coffre servant à stocker divers objets.
+
+![Coffre items](https://i.imgur.com/NB5iEG0.png) <br>
+
+</div> <br>
+
 ## Structures hiérarchiques
 
 - Les grades sont fixés par le patron de l'entreprise, ainsi que les salaires correspondants. <br> <br>
