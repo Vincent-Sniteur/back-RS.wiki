@@ -18,9 +18,9 @@
 
 ## Description du service
 
-- x
-- x
-- x <br> <br>
+- Le LSMC est un service public servant à soigner les habitants de l’île. <br>
+- Sa première mission est donc de soigner la population. <br>
+- Sa seconde mission est d’apporter de l’aide aux habitants en leur enseignant comment avoir une bonne hygiène de vie, <br> mais aussi savoir faire les premiers gestes de secours pour intervenir en cas d’absence des médecins. (utilisation des défibrillateurs) <br> <br>
 
 ## Structures hiérarchiques
 
@@ -106,7 +106,7 @@
 
 </div> <br> <br>
 
-- Liste des équipements achetables via le magasin entreprise :
+- Liste des équipements du services :
 <div dir="ltr" style="margin-left:0pt;" align="center">
 
 | Objets du LSMC        | Description                                                                                                       | Code admin              |
