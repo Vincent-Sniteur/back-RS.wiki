@@ -213,31 +213,44 @@ Objets bruts: <br>
 <br><br>
 Objets transformer : <br>
 
-| Nom de L'objet           | Description                       | Code admin         |
-| ------------------------ | --------------------------------- | ------------------ |
-| Pot au feu végétarien    | Provient de la Caisse alimentaire | vegan_meal         |
-| Assortiment d’onigiri    | Provient de la Caisse alimentaire | onigiri_assortment |
-| Festival de la viande    | Provient de la Caisse alimentaire | meat_festival      |
-| Légume royal aux viandes | Provient de la Caisse alimentaire | royal_vegetables   |
-| Cuve Saint Monnay        | 10 grappes de Muscat              | wine2              |
-| x                        | x                                 | x                  |
-| x                        | x                                 | x                  |
-| x                        | x                                 | x                  |
-| x                        | x                                 | x                  |
-| x                        | x                                 | x                  |
-| x                        | x                                 | x                  |
-| x                        | x                                 | x                  |
-| x                        | x                                 | x                  |
-| x                        | x                                 | x                  |
-| x                        | x                                 | x                  |
-| x                        | x                                 | x                  |
-| x                        | x                                 | x                  |
-| x                        | x                                 | x                  |
-| x                        | x                                 | x                  |
-| x                        | x                                 | x                  |
-| x                        | x                                 | x                  |
+| Nom de L'objet           | Description                                        | Code admin         |
+| ------------------------ | -------------------------------------------------- | ------------------ |
+| Pot au feu végétarien    | Provient de la Caisse alimentaire                  | vegan_meal         |
+| Assortiment d’onigiri    | Provient de la Caisse alimentaire                  | onigiri_assortment |
+| Festival de la viande    | Provient de la Caisse alimentaire                  | meat_festival      |
+| Légume royal aux viandes | Provient de la Caisse alimentaire                  | royal_vegetables   |
+| ------------------------ | -------------------------------------------------- | ------------------ |
+| Cuve Saint Monnay        | 10 grappes de Muscat                               | wine2              |
+| Indyspensable            | 10 Grappes de Chasselas                            | wine4              |
+| LaMano Blanc             | 10 grappes de Centennial                           | wine3              |
+| Mandatorien              | 10 grappes de Cardinal                             | wine1              |
+| ------------------------ | -------------------------------------------------- | ------------------ |
+| FruitForSub              | 2 grappes de chaque type de raisin                 | grapejuice4        |
+| JusKano                  | 4 grappes de Muscat                                | grapejuice2        |
+| Naples Gius              | 4 grappes de Cardinal                              | grapejuice1        |
+| OasClick                 | 4 grappes de Chasselas                             | grapejuice5        |
+| TropiCamak               | 4 grappes de Centennial                            | grapejuice2        |
+| ------------------------ | -------------------------------------------------- | ------------------ |
+| CHEHdar                  | 1 pot de lait écrémé                               | cheese8            |
+| GorgonZera               | 1 pot de lait écrémé                               | cheese9            |
+| Poveridou                | 1 pot de lait écrémé                               | cheese1            |
+| Moman-Tum                | 1 pot de lait demi-écrémé                          | cheese4            |
+| P-ti Dashque             | 1 pot de lait demi-écrémé                          | cheese5            |
+| Tchat qui rit            | 1 pot de lait demi-écrémé                          | cheese6            |
+| Caprice du tchat         | 1 pot de lait entier                               | cheese2            |
+| Cutmember                | 1 pot de lait entier                               | cheese7            |
+| Zaroille                 | 1 pot de lait entier                               | cheese3            |
+| ------------------------ | -------------------------------------------------- | ------------------ |
+| Lasbounou                | 4 abats, 4 langues, 4 rognons, 4 tripes, 4 viandes | sausage3           |
+| Sans-Pareil              | 4 abats, 4 langues, 4 rognons, 4 tripes, 4 viandes | sausage1           |
+| Saucifion                | 4 abats, 4 langues, 4 rognons, 4 tripes, 4 viandes | sausage5           |
+| Solong                   | 4 abats, 4 langues, 4 rognons, 4 tripes, 4 viandes | sausage2           |
+| Soziflard                | 4 abats, 4 langues, 4 rognons, 4 tripes, 4 viandes | sausage4           |
 
-</br>
+</div> <br><br>
+
+## Vehicules
+
 <!--END CM -->
 </body>
 </html>
